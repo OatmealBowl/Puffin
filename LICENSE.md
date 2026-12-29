@@ -1,8 +1,8 @@
-# Puffin permissions · 0.6.0
+# Puffin permissions · 0.6.1
 
 I’m OatmealBowl. I made Puffin for Sailwind and she’ll always be free. Take her out, change things for your own use and share your adventures. Fan art is always welcome!
 
-You can make and share original liveries, independent add-ons, machinery, repairs, accessibility improvements, compatibility patches, unofficial translations and other community expansions. Share your own work separately and use assets you have permission to use. A credit to [Puffin](https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.0) where appropriate is appreciated. It’s a courtesy. Required third-party credits still apply.
+You can make and share original liveries, independent add-ons, machinery, repairs, accessibility improvements, compatibility patches, unofficial translations and other community expansions. Share your own work separately and use assets you have permission to use. A credit to [Puffin](https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.1) where appropriate is appreciated. It’s a courtesy. Required third-party credits still apply.
 
 You can share complete, unchanged official downloads, including my bundle with Steamwind, with all documentation and notices. Keep access free. Ad-supported hosting is fine. Modpacks can declare dependencies and legitimate mod managers can cache and install the downloads.
 

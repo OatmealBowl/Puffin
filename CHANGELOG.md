@@ -1,5 +1,13 @@
 # Puffin · Changes
 
+## 0.6.1 · Highlights and emergency cutoff
+
+- Fixed fittings staying outlined after sleep or recovery. Switching to the exterior camera also clears Puffin’s highlights.
+- A brief loss of boarding status while you’re still over the deck no longer resets the throttle and gear. Puffin suspends thrust immediately and keeps your settings for up to a quarter of a second. Falling overboard still shuts the engine down.
+- Added `Steam stop` entries to Sailwind’s player log to help diagnose unexpected stops.
+
+**Updating from Puffin 0.6.0?** Quit Sailwind and back up your saves, plugins and settings. Extract the ZIP outside the game. Replace `BepInEx/plugins/Puffin/Puffin.dll` with the new file. Keep `Puffin.bin` and Steamwind 0.6.0 in place. You can continue your career without withdrawing the boat.
+
 ## 0.6.0 · First public beta
 
 - Buy Puffin at Siren Song for 90 gold and carry freight under steam, sail or both.

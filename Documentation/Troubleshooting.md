@@ -8,7 +8,7 @@
 | --- | --- |
 | No fresh log | Check the Windows x64 BepInEx 5 package, `winhttp.dll` and `doorstop_config.ini` beside `Sailwind.exe`. Use the [loader guide](https://docs.bepinex.dev/articles/user_guide/installation/index.html). |
 | No plugin messages | Look for an extra folder such as `BepInEx/BepInEx` or `BepInEx/plugins/BepInEx`. Extract the archives outside the game and copy just the provided top-level BepInEx folder to the game root. |
-| Missing Steamwind dependency | Check for `Loading [Steamwind: Steam Engine Framework 0.6.0]` and `Steamwind API 1 ready` before `Loading [Puffin 0.6.0]`. A loading line alone does not prove successful initialization. |
+| Missing Steamwind dependency | Check for `Loading [Steamwind: Steam Engine Framework 0.6.0]` and `Steamwind API 1 ready` before `Loading [Puffin 0.6.1]`. A loading line alone does not prove successful initialization. |
 | Duplicate versions or legacy conflict | Close the game. Search all plugin subfolders for `Steamwind.dll`, `Puffin.dll`, `Puffin.bin` and `FirstLight.dll`. Keep one matched pair, with the bank beside Puffin.dll. Move older product folders and the legacy plugin outside the loader. |
 | Missing bank, slot conflict or interface failure | Quit without saving. Verify the ZIP checksums, full product folders, game build and required versions. Test the matched pair in a fresh disposable slot. |
 | Good log but no ship | Steamwind alone provides machinery. Puffin is a separate plugin. Check both quays at **Siren Song** in Aestrin, especially if a starter occupies the usual berth. Visit **Fort Aestrin** for refits. |
@@ -28,6 +28,12 @@
 If the engine will not turn, check the stop after loading, direction, regulator, pressure and water. Below 64 kg, pump immediately. At 32 kg the fire and drive cut out. Replenish reserve, pump above 64 kg and relight. Boiler water is for machinery only.
 
 **Overboard** · Swim clear and approach the starboard ladder beside the wheelhouse, forward of the nameboard. Aim between the uprights and use **Board Puffin**. Read the fee and cargo warning before accepting the game’s Recover Boat option.
+
+## If the engine stops unexpectedly
+
+Check the boiler water, gear and red stop. Puffin cuts thrust when Sailwind loses track of you aboard. If you’re still over the deck, your settings can survive a gap of up to a quarter of a second. After a full stop you must reset the controls yourself. Low boiler water can also put the fire out.
+
+If it happens while walking aboard, note where you stood and the water reading. Before restarting, look for `Steam stop` in `%USERPROFILE%\AppData\LocalLow\Raw Lion Workshop\Sailwind\Player.log`. Copy just the relevant lines and remove any personal information.
 
 ## Preferences and help
 
