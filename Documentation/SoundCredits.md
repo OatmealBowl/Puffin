@@ -1,6 +1,6 @@
 # Puffin · Field recordings
 
-Eleven recordings supply Puffin’s machinery, bells and environmental effects. The title links below lead to the source pages. Sopwall adapted excerpts for this launch. Credits identify the sources without implying endorsement.
+Eleven recordings supply Puffin’s machinery, bells and environmental effects. The title links below lead to the source pages. OatmealBowl adapted excerpts for this launch. Credits identify the sources without implying endorsement.
 
 ## Creative Commons Attribution 4.0 International
 
@@ -34,6 +34,6 @@ The following courtesy credits distinguish [CC0 1.0 Universal](https://creativec
 
 Except for the bell described above, the effects use selected, filtered and levelled excerpts converted to mono 24 kHz PCM. Some combine layers, fades, repeated beats or crossfades. Playback can vary the pitch, gain, position and filtering. These effects interpret a working launch.
 
-Keep these notices with redistributed copies. If you share audio or footage containing CC BY material, include the applicable titles, credits, source and licence links, supplied notices, the edits described here and any further changes you make. Use attribution suited to the medium. For example, include these credits in a video description or link directly to a stable copy of this credit sheet where appropriate. Keep the *Water on Rocks* credit as prominent as comparable contributor credits. Please link the [original release](https://github.com/Sopwall/Puffin/releases/tag/v0.6.0).
+Keep these notices with redistributed copies. If you share audio or footage containing CC BY material, include the applicable titles, credits, source and licence links, supplied notices, the edits described here and any further changes you make. Use attribution suited to the medium. For example, include these credits in a video description or link directly to a stable copy of this credit sheet where appropriate. Keep the *Water on Rocks* credit as prominent as comparable contributor credits. Please link the [original release](https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.0).
 
 The mod terms do not restrict your independent rights in these recordings. The CC licences include disclaimers of warranty. Respect their terms on downstream restrictions and attribution requests. Game audio and other material may require separate permission.

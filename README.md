@@ -6,11 +6,11 @@
 
 I wanted to get the morning freight out of Siren Song even on days when the flags hang limp. Puffin is a 13.8 m coastal launch for Sailwind with a coal-fired boiler, a screw engine and two sails. When the breeze picks up, you can sail her home or keep the engine turning under canvas.
 
-**[Download Puffin with Steamwind · Free public beta 0.6.0](https://github.com/Sopwall/Puffin/releases/download/v0.6.0/Puffin-Bundle-0.6.0.zip)**
+**[Download Puffin with Steamwind · Free public beta 0.6.0](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.0/Puffin-Bundle-0.6.0.zip)**
 
-For your first voyage, take the bundle above. It includes both mods. Already have Steamwind 0.6.0? [Download Puffin alone](https://github.com/Sopwall/Puffin/releases/download/v0.6.0/Puffin-0.6.0.zip) instead. GitHub’s source archives don’t include the plugins.
+For your first voyage, take the bundle above. It includes both mods. Already have Steamwind 0.6.0? [Download Puffin alone](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.0/Puffin-0.6.0.zip) instead. GitHub’s source archives don’t include the plugins.
 
-[Release notes](https://github.com/Sopwall/Puffin/releases/tag/v0.6.0) · [Checksums](https://github.com/Sopwall/Puffin/releases/download/v0.6.0/SHA256SUMS.txt) · [Installation](Documentation/Installation.md) · [Updating](Documentation/Compatibility.md)
+[Release notes](https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.0) · [Checksums](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.0/SHA256SUMS.txt) · [Installation](Documentation/Installation.md) · [Updating](Documentation/Compatibility.md)
 
 > **Before uninstalling either mod**, unload all possessions and cargo. [Withdraw Puffin](Documentation/Withdrawal.md) in every affected career with both mods installed. There’s no refund. Removing files first can prevent the career from loading.
 
@@ -42,10 +42,10 @@ Open the HTML guides from the extracted `Documentation` folder in your browser. 
 
 Earlier careers and other mod combinations have limited testing. The purchase prompt can overlap the painted sign from some angles. A booklet taken ashore may show the game’s navigation text after removal.
 
-Try [troubleshooting](Documentation/Troubleshooting.md) or [report a problem](https://github.com/Sopwall/Puffin/issues/new/choose). Remove personal details from logs first. There’s no automatic telemetry. I’ll help when I can.
+Try [troubleshooting](Documentation/Troubleshooting.md) or [report a problem](https://github.com/OatmealBowl/Puffin/issues/new/choose). Remove personal details from logs first. There’s no automatic telemetry. I’ll help when I can.
 
 I’d love to see your liveries, drawings and voyage stories. Please credit Puffin where you can. She’ll stay free. The implementation and editable models remain private. See [permissions](LICENSE.md), [recording credits](Documentation/SoundCredits.md) and [acknowledgements](THIRD-PARTY-NOTICES.md).
 
-[Changes](CHANGELOG.md) · [Ideas for later](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Discussions](https://github.com/Sopwall/Puffin/discussions)
+[Changes](CHANGELOG.md) · [Ideas for later](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Discussions](https://github.com/OatmealBowl/Puffin/discussions)
 
-*An unofficial Sailwind mod by Sopwall, powered by [Steamwind](https://github.com/Sopwall/Steamwind/releases/tag/v0.6.0). No endorsement by Raw Lion Workshop. Siren Song Shipbuilding Company is fictional.*
+*An unofficial Sailwind mod by OatmealBowl, powered by [Steamwind](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0). No endorsement by Raw Lion Workshop. Siren Song Shipbuilding Company is fictional.*

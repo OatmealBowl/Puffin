@@ -1,10 +1,10 @@
 # Helping with Puffin
 
-Found a snag? Search [Issues](https://github.com/Sopwall/Puffin/issues) first. If it’s new, [open a report](https://github.com/Sopwall/Puffin/issues/new/choose) with your versions, other mods and steps to reproduce it. For handling problems, tell me how much you carried, where you stowed it and what the sea was doing. Questions and early ideas fit in [Discussions](https://github.com/Sopwall/Puffin/discussions) or the Sailwind community.
+Found a snag? Search [Issues](https://github.com/OatmealBowl/Puffin/issues) first. If it’s new, [open a report](https://github.com/OatmealBowl/Puffin/issues/new/choose) with your versions, other mods and steps to reproduce it. For handling problems, tell me how much you carried, where you stowed it and what the sea was doing. Questions and early ideas fit in [Discussions](https://github.com/OatmealBowl/Puffin/discussions) or the Sailwind community.
 
 If a save looks wrong, stop without saving again. Keep the originals and read the [recovery steps](Documentation/Compatibility.md). Use a spare career for testing. Keep saves private and remove personal information from logs before sharing.
 
-Corrections, translations and original illustrations for the guides are welcome. For [SDK improvements](https://github.com/Sopwall/Steamwind/blob/main/CONTRIBUTING.md), head over to Steamwind. Puffin’s implementation is private.
+Corrections, translations and original illustrations for the guides are welcome. For [SDK improvements](https://github.com/OatmealBowl/Steamwind/blob/main/CONTRIBUTING.md), head over to Steamwind. Puffin’s implementation is private.
 
 - For a big change, open an issue first. For translations, tell me the language and version and keep the withdrawal warning clear.
 - Explain how you checked your work. Submit only material you have authority to share here and in the free downloads.

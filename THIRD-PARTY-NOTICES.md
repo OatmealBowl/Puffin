@@ -1,6 +1,6 @@
 # Credits and independent software
 
-Sopwall · 0.6.0
+OatmealBowl · 0.6.0
 
 This is an unofficial [Sailwind](https://store.steampowered.com/app/1764530/Sailwind/) mod. No endorsement by Raw Lion Workshop, the tool authors or the recordists is implied.
 
@@ -16,7 +16,7 @@ These downloads contain no copy of the game, loader or their libraries. Third-pa
 
 ## Puffin
 
-Siren Song Shipbuilding Company is the launch’s fictional builder. Sopwall publishes the mod. The vessel, drawings and captain mascot are project designs. Historical machinery and ordinary shipbuilding conventions remain available for independent interpretation.
+Siren Song Shipbuilding Company is the launch’s fictional builder. OatmealBowl publishes the mod. The vessel, drawings and captain mascot are project designs. Historical machinery and ordinary shipbuilding conventions remain available for independent interpretation.
 
 Puffin needs Steamwind. The official bundle includes both products with their separate terms. The standalone launch uses your separately installed framework.
 
