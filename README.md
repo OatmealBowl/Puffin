@@ -20,6 +20,8 @@ For your first voyage, take the bundle above. It includes both mods. Already hav
 2. Extract your ZIP outside the game. Merge its `BepInEx` folder into the folder containing `Sailwind.exe`. Keep one copy of each plugin. At the menu, check `BepInEx/LogOutput.log` for both mods and any errors.
 3. Start a **fresh Aestrin career**. At Siren Song, check both quays for the dark funnel. Press **F** on the green board to buy Puffin for **90 gold**. Keep some crowns for coal, boiler water and provisions.
 
+Using **New Beginnings 1.11.3** at Siren Song? Choose the **cog**. The starter dhow can overlap Puffin at the quay and leave her adrift. See [starting a career](Documentation/Compatibility.md#starting-a-career).
+
 ## Your first watch
 
 <img align="right" src="Media/Passage.png" width="180" alt="Illustration of Puffin under steam with sails furled">

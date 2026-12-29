@@ -15,6 +15,8 @@ Steamwind and Puffin have independent versions. Puffin 0.6.0 requires `net.steam
 
 Start fresh in an unused Aestrin slot. Earn the 90 gold through trade and currency exchange. Keep crowns for provisions. Alternatively, **New Beginnings 1.11.3** can start a cog at Siren Song with custom funds. One tested start used 90 gold and 1,350 Aestrin crowns. With the game shut, that mod’s `[Starting Currency Overrides]` in `BepInEx/config/com.skeptic043.sailwind.newbeginnings.cfg` used `Aestrin = 1350` and `Gold = 90`. These optional settings affect new starts.
 
+For a **New Beginnings 1.11.3** start at Siren Song, avoid the dhow. In one fresh career the two boats started in the same berth, Puffin drifted away and the game reported the dhow sinking. With the cog, Puffin was tied up at the other quay. If the boats overlap on a new start, quit without saving and try a cog in an unused slot.
+
 A test career from Puffin 0.5.2 continued on the beta. This is limited evidence. Earlier careers remain outside the support target. Even a different profile can still use the same save files. Never reopen a withdrawn slot’s old backups without the original dependencies.
 
 ## Updating an existing pair

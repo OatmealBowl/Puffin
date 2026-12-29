@@ -12,6 +12,7 @@
 | Duplicate versions or legacy conflict | Close the game. Search all plugin subfolders for `Steamwind.dll`, `Puffin.dll`, `Puffin.bin` and `FirstLight.dll`. Keep one matched pair, with the bank beside Puffin.dll. Move older product folders and the legacy plugin outside the loader. |
 | Missing bank, slot conflict or interface failure | Quit without saving. Verify the ZIP checksums, full product folders, game build and required versions. Test the matched pair in a fresh disposable slot. |
 | Good log but no ship | Steamwind alone provides machinery. Puffin is a separate plugin. Check both quays at **Siren Song** in Aestrin, especially if a starter occupies the usual berth. Visit **Fort Aestrin** for refits. |
+| Puffin drifts away before purchase | If you started at Siren Song with a dhow in New Beginnings 1.11.3, the boats can overlap. Quit without saving and try the [cog start](Compatibility.md#starting-a-career) in an unused slot. |
 | Stalled start or missing items | Stop without saving. Preserve the affected files. Check for missing mods and restore the matching backup. Large mod collections can start slowly. Isolate additional mods on fresh test careers only. |
 
 ## From cold to slow ahead
