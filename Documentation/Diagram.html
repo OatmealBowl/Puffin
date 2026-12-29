@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Puffin — Steam Launch · Engineering plates · 0.6.0</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#113739;--paper:#fffdf4;--red:#91381e;--rule:#ab9c7f}
+body{font:16px/1.38 system-ui,sans-serif;color:var(--ink);background:#eae5d8;margin:0}
+main{width:min(100%,60rem);margin:1.6rem auto;padding:2.35rem 3rem;background:var(--paper);box-shadow:0 5px 34px #13373915}
+h1,h2,p,figure{margin:0}
+h1,h2{font:normal 1.7em/1.15 Georgia,serif;letter-spacing:-.028em}
+h1{font-size:2.8em;letter-spacing:-.045em;margin:.05em 0}
+header,footer,.title{display:flex;gap:1em;align-items:baseline;justify-content:space-between}
+header{align-items:center;padding-bottom:.78em;border-bottom:4px double var(--ink)}
+small,footer{font:bold .74em/1.3 system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase}
+small,b,strong{color:var(--red)}
+header p{font-size:.92em;text-align:right}
+.title{margin:.72em 0 .36em}
+.title span{font-size:.9em}
+figure{padding-block:.18em;overflow-x:auto}
+figure svg{display:block;width:100%;height:auto;stroke-linecap:round;stroke-linejoin:round}
+svg text{font:16px Arial,sans-serif;fill:#113739;stroke:none}
+svg .key{font:bold 18px Georgia,serif}
+svg .scale{font:bold 13px Arial,sans-serif}
+svg .hazard{fill:#91381e}
+svg .name{font:bold 16px Arial,sans-serif;text-anchor:middle}
+svg .minor{font:15px Arial,sans-serif;text-anchor:middle}
+svg .engine{stroke:#113739;stroke-width:2;fill:#fff9e9}
+svg .guide{stroke:#395555;stroke-width:1.65;fill:none}
+.notes{padding:.62em 0;border-block:1px solid var(--rule);display:grid;grid-template-columns:1fr 1fr;gap:1.65em;font-size:.95em}
+footer{padding-top:1em}
+a{color:inherit;text-underline-offset:.25em}
+@media screen and (max-width:760px){
+main{margin:0;padding:1.2em}
+.title,header,footer{display:block}
+header p{text-align:left}
+h1{font-size:2.3em}
+h2{margin-bottom:.25em}
+figure svg{width:735px}
+.notes{display:block}
+p+p{margin-top:.6em}
+footer a{display:block;margin-top:.6em}
+figure::before{content:"Scroll sideways to follow the drawing";display:block;color:var(--red);font-size:.85em;margin-bottom:.5rem}
+}
+@page{margin:11mm}
+@media print{
+body{font:10.35pt/1.3 Arial,sans-serif}
+main{box-shadow:none;background:white;margin:0;padding:0;width:100%}
+small,footer{font-family:Arial,sans-serif}
+a{text-decoration:none}
+figure{overflow:visible}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div>
+<small>Puffin — Steam Launch &nbsp; / &nbsp; Siren Song Shipbuilding Company</small>
+<h1>Engineering plates</h1>
+</div>
+<p>Yard No. 001 &nbsp; · &nbsp; Engine No. 001<br>Siren Song, Aestrin &nbsp; · &nbsp; 1865</p>
+</header>
+<div class="title">
+<h2>I &nbsp; The firing station</h2>
+<span>From the starboard steps, facing inboard</span>
+</div>
+<figure tabindex="0" aria-label="Firing station drawing">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 286" role="img" aria-labelledby="boiler-title boiler-desc">
+<title id="boiler-title">Boiler controls seen from the starboard working space</title>
+<desc id="boiler-desc">The pressure gauge is above the striker and furnace. Draught is beneath the door. The water glass and hand pump are to the right. The example shows about 5.5 bar and 160 kilograms of water.</desc>
+<defs>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V6" stroke="#597974" stroke-width="1.3"/></pattern>
+<pattern id="vents" width="12" height="8" patternUnits="userSpaceOnUse"><path d="M4 0V8" stroke="#d6ad6b" stroke-width="5"/></pattern>
+</defs>
+<g class="engine">
+<path d="M336 4V27H412V4" fill="url(#hatch)"/>
+<path d="M239 29Q370 3 501 29V269Q370 293 239 269Z" fill="#e8efea"/>
+<path d="M239 29Q263 22 282 22V275L239 269ZM466 24L501 29V269L466 276Z" fill="url(#hatch)" stroke="none"/>
+<path d="M241 29Q370 2 502 29M242 40Q371 13 501 40M240 268Q370 293 502 268" fill="none"/>
+<path d="M237 49Q370 23 503 49V61Q370 35 237 61ZM237 173Q370 189 503 173V183Q370 201 237 183Z" fill="#e0b36d"/>
+<path d="M248 53L274 49M465 49L492 53M246 179L295 182M430 182L488 179" stroke-dasharray="2 10" stroke-width="4"/>
+<!-- The scale spans 264 degrees, 33 degrees to each bar. -->
+<circle cx="344" cy="96" r="57" fill="#d5a354"/>
+<circle cx="344" cy="96" r="51"/>
+<circle cx="344" cy="96" r="48" fill="none" stroke-width="1"/>
+<path d="M308.33 128.12 A48 48 0 1 1 379.67 128.12" stroke-dasharray="1 1.765" stroke-width="4" stroke-linecap="butt" fill="none"/>
+<path d="M391.4 103.5A48 48 0 0 1 379.67 128.12" stroke="#a6381c" stroke-width="5" fill="none"/>
+<g text-anchor="middle">
+<text x="318" y="123" class="scale">0</text>
+<text x="311" y="87" class="scale">2</text>
+<text x="344" y="66" class="scale">4</text>
+<text x="377" y="87" class="scale">6</text>
+<text x="370" y="123" class="scale hazard">8</text>
+<text x="344" y="133" class="scale">BAR</text>
+</g>
+<path d="M331 105L377 68L333 108Z" stroke="#91381e" fill="#91381e"/>
+<circle cx="344" cy="96" r="6" fill="#e8b65d"/>
+<rect x="432" y="43" width="28" height="118" rx="7" fill="#fff"/>
+<rect x="438" y="71" width="16" height="80" fill="#3d8e96" stroke="none"/>
+<path d="M434 47V155M458 47V155" stroke="#b48239" stroke-width="4"/>
+<path d="M435 51H442M435 55H442M435 59H442M435 63H442M435 67H442M435 71H442M435 75H442M435 79H442M435 83H442M435 87H442M435 91H442M435 95H442M435 99H442M435 103H442M435 107H442M435 111H442M435 115H442M435 119H442M435 123H442M435 127H442M435 131H442M435 135H442M435 139H442M435 143H442M435 147H442" stroke-width="1"/>
+<path d="M431 71H461M431 91H461" stroke="#126349" stroke-width="3"/>
+<path d="M431 119H461M431 135H461" stroke="#a1381e" stroke-width="3"/>
+<path d="M429 42H463V51H429ZM429 151H463V160H429Z" fill="#e8b65d"/>
+<path d="M445 160V171H483V244" fill="none" stroke-width="7"/>
+<rect x="472" y="191" width="22" height="61" rx="5" fill="#b46736"/>
+<path d="M466 193H500V201H466ZM466 239H500V247H466Z" fill="#e8b65d"/>
+<path d="M484 191V165L503 128" fill="none" stroke-width="6"/>
+<circle cx="484" cy="164" r="6" fill="#e8b65d"/>
+<rect x="492" y="121" width="25" height="11" rx="4" fill="#b46633"/>
+<rect x="284" y="152" width="26" height="16" rx="5" fill="#b33e24"/>
+<rect x="292" y="155" width="10" height="9" rx="3" fill="#ed805a"/>
+<rect x="293" y="173" width="122" height="70" rx="6" fill="#deb373"/>
+<rect x="300" y="180" width="108" height="56" rx="3" fill="#335859"/>
+<path d="M307 184V232M312 184V232M317 184V232M398 184V232M402 184V232" stroke="#7d9891" stroke-width="1"/>
+<path d="M285 185H305V193H285ZM285 222H305V230H285Z" fill="#db9a40"/>
+<path d="M397 209H426V219" fill="none" stroke="#e8b65d" stroke-width="6"/>
+<rect x="334" y="198" width="47" height="16" rx="4" fill="#182f32"/>
+<path d="M340 210L347 203L354 210L366 203L374 211" fill="none" stroke="#f5904b" stroke-width="3"/>
+<path d="M301 251H410V271H301Z" fill="#19373a"/>
+<path d="M305 255H405V267H305Z" fill="url(#vents)" stroke="none"/>
+<path d="M366 252H407V270H366Z" fill="#c5d2c9"/>
+</g>
+<g class="guide">
+<path d="M170 62H228L288 87M144 139H220L283 160M141 194H221L289 207M137 251H218L301 261M460 76L514 48H543M517 127L543 150M414 265L515 242H543"/>
+</g>
+<g>
+<text x="4" y="38" class="key">Steam pressure</text>
+<text x="4" y="60">0–8 bar gauge</text>
+<text x="4" y="82">Depart at 5–6 bar.</text>
+<text x="4" y="119" class="key">Red striker</text>
+<text x="4" y="141">Light the fire.</text>
+<text x="4" y="174" class="key">Furnace door</text>
+<text x="4" y="196">2 kg per load</text>
+<text x="4" y="216">12 kg to light from cold</text>
+<text x="4" y="239" class="key">Draught</text>
+<text x="4" y="260">F opens • R shuts</text>
+<text x="552" y="33" class="key">Boiler glass · 0–208 kg</text>
+<text x="552" y="56">Shown at 160 kg.</text>
+<text x="552" y="79" class="hazard">Below 64 kg, feed now.</text>
+<text x="552" y="101" class="hazard">At 32 kg, steam cuts off.</text>
+<text x="552" y="142" class="key">Hand pump</text>
+<text x="552" y="164">Hold F for 1.1 seconds.</text>
+<text x="552" y="185">Release after each stroke.</text>
+<text x="552" y="206">Up to 9 L per stroke.</text>
+<text x="552" y="241" class="key">Air shutter</text>
+<text x="552" y="263">100% to light • 0% to shut</text>
+</g>
+</svg>
+</figure>
+<div class="notes">
+<p><b>Safety valve</b> &nbsp; Opens at 7 bar and closes at 5.8. Ease draught if steam keeps lifting the valve. The whistle and relief valve can still draw steam with the stop shut.</p>
+<p><b>After a low-water trip</b> &nbsp; Check reserve litres. Refill at the green inlet, pump above 64 kg in the boiler and relight. Check pressure before opening the stop.</p>
+</div>
+<div class="title">
+<h2>II &nbsp; From tank to screw</h2>
+<span>Flow schematic &nbsp; · &nbsp; Dashed lines show optional routes</span>
+</div>
+<figure tabindex="0" aria-label="Water, steam and propulsion drawing">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 286" role="img" aria-labelledby="plant-title plant-desc">
+<title id="plant-title">Water feed, steam admission, shaft drive and exhaust return</title>
+<desc id="plant-desc">Hand or optional shaft feed moves water from the reserve into the boiler. Boiler steam passes through the red stop and regulator to the reversing engine. The engine drives the three-blade screw. Exhaust goes to atmosphere or through the optional condenser and three-kilogram hotwell back to the reserve. Whistle and safety valve draw from the boiler directly.</desc>
+<defs>
+<marker id="blue-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto" viewBox="0 0 10 10" refX="9" refY="5"><path fill="#155f71" d="M0 0L10 5L0 10Z"/></marker>
+<marker id="steam-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto" viewBox="0 0 10 10" refX="9" refY="5"><path fill="#943d20" d="M0 0L10 5L0 10Z"/></marker>
+</defs>
+<g class="engine">
+<!-- Feedwater -->
+<path d="M8 90H117V157H8Z"/>
+<path d="M10 120Q36 114 61 120T115 120V155H10Z" fill="#b6dad4" stroke="none"/>
+<text class="name" x="62" y="112">Reserve</text>
+<text class="minor" x="62" y="141">0–600 L</text>
+<path d="M27 79V53H49V79M20 53H56" fill="none" stroke="#21746e" stroke-width="5"/>
+<text x="7" y="34" class="key">Fresh water</text>
+<rect x="154" y="60" width="105" height="67" rx="5"/>
+<text class="name" x="206" y="82">Hand</text>
+<text class="name" x="206" y="103">pump</text>
+<rect x="154" y="153" width="105" height="55" rx="5" stroke-dasharray="5 4"/>
+<text class="name" x="206" y="175">Shaft</text>
+<text class="name" x="206" y="195">pump</text>
+<g stroke="#155f71" stroke-width="3" fill="none" marker-end="url(#blue-arrow)">
+<path d="M38 59V86"/>
+<path d="M117 122H135V93H151"/>
+<path d="M135 122V181H151" stroke-dasharray="6 5"/>
+<path d="M259 93H294"/>
+<path d="M259 181H276V145H294" stroke-dasharray="6 5"/>
+</g>
+<!-- Boiler and live steam -->
+<path d="M298 86Q341 57 384 86V158Q341 183 298 158Z" fill="#ffe3b0"/>
+<path d="M298 125Q321 119 342 125T384 125V158Q341 183 298 158Z" fill="#b6dad4"/>
+<text class="name" x="341" y="111">Boiler</text>
+<path d="M341 70V40" fill="none" stroke="#943d20" stroke-width="3" marker-end="url(#steam-arrow)"/>
+<text class="name hazard" x="341" y="25">Whistle &amp; safety valve</text>
+<path d="M384 121H526" fill="none" stroke="#943d20" stroke-width="3" marker-end="url(#steam-arrow)"/>
+<path d="M405 110L434 132V110L405 132Z" fill="#cb4f30"/>
+<path d="M466 110L495 132V110L466 132Z" fill="#d9a858"/>
+<path d="M419 120V94M407 94H431M480 117V101L489 89" fill="none" stroke-width="3"/>
+<text class="name" x="419" y="79">Stop</text>
+<text class="minor" x="477" y="154">Regulator</text>
+<!-- Gear and shaft -->
+<rect x="531" y="84" width="105" height="78" rx="6" fill="#e5eee4"/>
+<text class="name" x="583" y="108">Engine</text>
+<text class="minor" x="583" y="129">Reverser</text>
+<text class="minor" x="583" y="149">A • N • R</text>
+<path d="M636 117H729V125H636Z" fill="#d9a158"/>
+<path d="M653 110Q646 121 653 132M660 110Q654 121 660 132" fill="none"/>
+<text class="minor" x="672" y="100">Shaft</text>
+<g transform="translate(731 121)">
+<path d="M-3 1C-24-21-18-43 5-42C31-41 4-16 4 1Z" fill="#e6b65d"/>
+<path transform="rotate(120)" d="M-3 1C-24-21-18-43 5-42C31-41 4-16 4 1Z" fill="#e6b65d"/>
+<path transform="rotate(240)" d="M-3 1C-24-21-18-43 5-42C31-41 4-16 4 1Z" fill="#e6b65d"/>
+<circle r="8" fill="#875326"/>
+</g>
+<text class="name" x="710" y="177">580 mm</text>
+<text class="minor" x="710" y="196">Three blades</text>
+<!-- Exhaust and optional recovery -->
+<path d="M583 84V41" stroke="#943d20" fill="none" stroke-width="3" marker-end="url(#steam-arrow)"/>
+<text class="name hazard" x="583" y="25">Exhaust to funnel</text>
+<path d="M583 162V207H551" stroke="#943d20" fill="none" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#steam-arrow)"/>
+<rect x="414" y="184" width="133" height="60" rx="7" fill="#e5eee4"/>
+<text class="name" x="480" y="205">Condenser</text>
+<path d="M428 218H533M428 225H533M428 232H533" stroke="#21746e" stroke-width="2"/>
+<path d="M448 245V255H427M512 245V255H533" fill="none" stroke="#21746e" stroke-width="2"/>
+<text class="minor" x="484" y="276">Separate seawater circuit</text>
+<rect x="284" y="194" width="95" height="47" rx="5" fill="#e5eee4"/>
+<text class="name" x="331" y="213">Hotwell</text>
+<text class="minor" x="331" y="232">0–3 kg</text>
+<path d="M413 217H382M284 217H272V233H64V161" fill="none" stroke="#155f71" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#blue-arrow)"/>
+<text x="47" y="258">Warm return to reserve</text>
+<text x="562" y="235" class="hazard">Excess steam vents.</text>
+</g>
+</svg>
+</figure>
+<div class="notes">
+<p><b>At the helm</b> &nbsp; From left to right, find the regulator, reverser and red stop. Go through neutral and wait for zero RPM before reversing. Backspace cuts admission. The shaft coasts. Close draught separately.</p>
+<p><b>With the condenser</b> &nbsp; Select Condensing below the vacuum dial. Try 40% regulator and 58% draught. Keep feeding the boiler. More bypass on the optional shaft pump means less feed. Pump by hand at rest.</p>
+</div>
+<footer><span>Sopwall &nbsp; · &nbsp; 0.6.0 &nbsp; · &nbsp; Sailwind gameplay only</span><a href="QuickStart.html">Quick start</a><a href="Manual.html">Owner’s handbook</a></footer>
+</main>
+</body>
+</html>

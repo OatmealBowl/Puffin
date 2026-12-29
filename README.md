@@ -1,0 +1,49 @@
+<img align="right" src="Media/Captain.png" width="150" alt="The captain, an Atlantic puffin in a peaked cap">
+
+# Puffin — Steam Launch
+
+*Siren Song Shipbuilding Company · Siren Song, Aestrin · Yard No. 001*
+
+I wanted to get the morning freight out of Siren Song even on days when the flags hang limp. Puffin is a 13.8 m coastal launch for Sailwind with a coal-fired boiler, a screw engine and two sails. When the breeze picks up, you can sail her home or keep the engine turning under canvas.
+
+**[Download Puffin with Steamwind · Free public beta 0.6.0](https://github.com/Sopwall/Puffin/releases/download/v0.6.0/Puffin-Bundle-0.6.0.zip)**
+
+For your first voyage, take the bundle above. It includes both mods. Already have Steamwind 0.6.0? [Download Puffin alone](https://github.com/Sopwall/Puffin/releases/download/v0.6.0/Puffin-0.6.0.zip) instead. GitHub’s source archives don’t include the plugins.
+
+[Release notes](https://github.com/Sopwall/Puffin/releases/tag/v0.6.0) · [Checksums](https://github.com/Sopwall/Puffin/releases/download/v0.6.0/SHA256SUMS.txt) · [Installation](Documentation/Installation.md) · [Updating](Documentation/Compatibility.md)
+
+> **Before uninstalling either mod**, unload all possessions and cargo. [Withdraw Puffin](Documentation/Withdrawal.md) in every affected career with both mods installed. There’s no refund. Removing files first can prevent the career from loading.
+
+## Getting aboard
+
+1. I tested **Sailwind 1.0.7 on Windows x64** with BepInEx 5.4.23.5. Quit the game, back up your saves, plugins and settings, then [install the loader](Documentation/Installation.md) if needed.
+2. Extract your ZIP outside the game. Merge its `BepInEx` folder into the folder containing `Sailwind.exe`. Keep one copy of each plugin. At the menu, check `BepInEx/LogOutput.log` for both mods and any errors.
+3. Start a **fresh Aestrin career**. At Siren Song, check both quays for the dark funnel. Press **F** on the green board to buy Puffin for **90 gold**. Keep some crowns for coal, boiler water and provisions.
+
+## Your first watch
+
+<img align="right" src="Media/Passage.png" width="180" alt="Illustration of Puffin under steam with sails furled">
+
+Stay tied up with the red stop shut and the reverser in neutral. Check the boiler and pump if needed to reach 150–160 kg of water. From an empty grate, shovel in six loads of coal. Open the draught fully, press the red striker and shut the firebox door. Give her several minutes to reach 5–6 bar. Ease the draught to 65% and check the fire and water again.
+
+Check traffic, release both lines and make sure the anchor is stowed. Open the red stop, select ahead and tap **F** once on the regulator for 25% power. Use **R** to ease off. **Backspace** isolates steam. Close the draught separately and leave room to coast.
+
+Check fire and water every four real minutes, sooner under load. For ordinary coastal work I’d plan around **two tonnes of loose weight**, including furniture and stores. Stow heavy freight low and evenly. In worsening seas keep to 1.6 tonnes or less, shut the hatch and seek shelter before a gale.
+
+At Fort Aestrin you can change the paint and fittings, add a condenser to recover water from exhaust steam or fit a feed pump. Use **F8** to name the launch. Once secure, cook on the iron range or turn in for the night in the cabin.
+
+## Guides and support
+
+Open the HTML guides from the extracted `Documentation` folder in your browser. GitHub may show their source.
+
+[First firing card](Documentation/QuickStart.html) · [Owner’s handbook](Documentation/Manual.html) · [Engineering plates](Documentation/Diagram.html) · [Machinery](Documentation/Engineering.md) · [Back aboard after a fall](Documentation/Overboard.md)
+
+Earlier careers and other mod combinations have limited testing. The purchase prompt can overlap the painted sign from some angles. A booklet taken ashore may show the game’s navigation text after removal.
+
+Try [troubleshooting](Documentation/Troubleshooting.md) or [report a problem](https://github.com/Sopwall/Puffin/issues/new/choose). Remove personal details from logs first. There’s no automatic telemetry. I’ll help when I can.
+
+I’d love to see your liveries, drawings and voyage stories. Please credit Puffin where you can. She’ll stay free. The implementation and editable models remain private. See [permissions](LICENSE.md), [recording credits](Documentation/SoundCredits.md) and [acknowledgements](THIRD-PARTY-NOTICES.md).
+
+[Changes](CHANGELOG.md) · [Ideas for later](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Discussions](https://github.com/Sopwall/Puffin/discussions)
+
+*An unofficial Sailwind mod by Sopwall, powered by [Steamwind](https://github.com/Sopwall/Steamwind/releases/tag/v0.6.0). No endorsement by Raw Lion Workshop. Siren Song Shipbuilding Company is fictional.*

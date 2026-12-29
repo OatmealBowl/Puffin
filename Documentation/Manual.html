@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Puffin · Owner’s handbook · The Maiden Voyage</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f7f3e9;--ink:#183738;--green:#123937;--bronze:#913d20;--line:#c5bca3;--hint:#495952}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+.cover,nav,main,footer{margin:auto;max-width:1132px;padding-inline:30px}
+header{background:var(--green);color:#fcf6e8;border-bottom:5px double #d8b574}
+.cover{display:grid;grid-template-columns:.83fr 1.17fr;gap:36px;align-items:center;padding-block:42px 30px}
+.cover img{border:1px solid #98794e;outline:1px solid #b2955b;outline-offset:5px}
+h1,h2,h3{font:normal 2em/1.13 Georgia,serif;margin:8px 0 18px;text-wrap:balance}
+h1{font-size:clamp(4.4rem,9vw,7.6rem);letter-spacing:-.055em;margin:0}
+h2{font-size:clamp(2rem,5vw,3.1rem);letter-spacing:-.034em}
+h3{font-size:1.48em;font-weight:500;margin-top:1.2rem}
+p,li{max-width:76ch;text-wrap:pretty}p:last-child{margin-bottom:0}li{margin:.65em 0}
+small,nav,.back{font-weight:700;font-size:.75rem;letter-spacing:.125em;text-transform:uppercase}
+header small,.cover b{color:#f0c480}small,.back,strong{color:var(--bronze)}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--bronze)}header a:hover{color:#ffdb93}
+a:focus-visible,input:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #b84921;outline-offset:4px}
+nav{display:flex;flex-wrap:wrap;gap:14px 23px;padding-block:16px 28px}
+nav a{display:block}
+main{padding-bottom:2rem}
+section{padding:3rem 0 2.5rem;border-bottom:1px solid var(--line)}
+.back{float:right;padding:4px 0 4px 12px}
+article,.parallel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;margin:26px 0;align-items:center}
+.parallel{align-items:start}
+article h3:first-child,article ol:first-child{margin-top:0}
+figure{margin:0}img{width:100%;display:block;height:auto}
+.zoom{display:block;border:0;padding:0;background:none;cursor:zoom-in;width:100%}
+dialog{padding:8px 10px 10px;background:var(--paper);border:1px solid var(--line);max-width:97vw;max-height:96vh;color:inherit}
+dialog::backdrop{background:#052221d9}
+dialog img{width:auto;max-width:100%;max-height:77vh;object-fit:contain;margin:auto;cursor:zoom-out}
+dialog button{border:0;background:var(--green);color:white;display:block;margin:0 0 8px auto;padding:6px 14px;font:600 1rem system-ui;cursor:pointer}
+dialog figcaption{max-width:70ch}
+figcaption,.note{color:var(--hint);font-size:.9rem;margin-top:.65rem}
+code{font:.91em/1.5 Consolas,monospace;overflow-wrap:anywhere}
+aside{padding:17px 22px;background:#eee6d2;border-left:4px solid #a54b23;max-width:87ch}
+kbd{border:1px solid #82928b;box-shadow:0 1px #82928b;font:700 .84em system-ui;border-radius:4px;padding:1px 5px;white-space:nowrap;background:#fbf8ef}
+details{border-top:1px solid var(--line);padding-bottom:1rem}
+summary{cursor:pointer;font-weight:650;padding-top:.9em}
+table{border-collapse:collapse;width:100%;font-size:.94em;text-align:left}
+td,th{padding:.6em .65em;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--green);color:var(--paper);font-weight:600}
+td:first-child{font-weight:650}td:nth-child(2){font-variant-numeric:tabular-nums}
+fieldset{margin:0;border:1px solid var(--line);padding:1.1rem 1.4rem 1.45rem;min-width:0}
+legend{padding:0 10px;font:1.36em Georgia,serif}
+input{font:inherit;color:var(--ink);accent-color:var(--green)}
+input[type=number]{width:6.2rem;padding:2px 5px;border:1px solid #958d76;background:#fffdf9}
+input[type=checkbox]{margin:5px 10px 0 0;width:18px;height:18px;flex:none}
+label{display:flex;align-items:start;margin:9px 0}
+form label{align-items:center;justify-content:space-between;gap:8px}
+output{display:block;border-top:1px solid var(--line);padding-top:8px;font-variant-numeric:tabular-nums;font-weight:620;color:#813913}
+footer{padding-bottom:3rem;font-size:.94rem}
+@media(max-width:770px){
+body{font-size:16px}.cover,nav,main,footer{padding-inline:19px}
+.cover,article,.parallel{display:block}
+.cover img{margin-top:1.7rem}.cover{padding-block:2rem 1rem}
+nav{gap:14px 18px}
+section{padding:2rem 0}
+figure,fieldset{margin:1.25rem 0}
+td,th{padding:.5em .3em}
+.back{font-size:.68rem}.parallel h3{margin-top:1.6rem}
+}
+@media print{
+body{font-size:10.2pt;background:white;color:#1d2820}
+header,th{background:none;color:black}header small,.cover b{color:#733319}
+nav,.back{display:none}
+.cover,main,footer{padding:0}h1{font-size:52pt}h2{font-size:24pt}
+section{padding:1rem 0}figure,article,tr,aside,fieldset{break-inside:avoid}
+h2,h3{break-after:avoid}article{margin:10pt 0}
+}
+</style>
+<style>.cover>img{max-width:270px;justify-self:center}article{display:block;max-width:48rem;margin:1.45rem auto}article:empty{display:none}</style></head>
+<body id="top">
+<header>
+<div class="cover"><div>
+<small>Steam Packet &nbsp; / &nbsp; Owner’s handbook</small>
+<h1>Puffin</h1>
+<p><b>Siren Song &nbsp; · &nbsp; 90 gold</b></p>
+<p>Your first watch aboard a single-handed coastal steamer, from buying coal to bringing her alongside again.</p>
+<small>SP-01 &nbsp; / &nbsp; The Maiden Voyage &nbsp; / &nbsp; Public beta 0.6.0</small>
+</div>
+<img src="Passage.png" alt="Illustration of Puffin under steam">
+</div>
+<nav aria-label="Contents">
+<a href="QuickStart.html">Quick start</a><a href="Diagram.html">Engineering plates</a>
+<a href="#install">Install</a><a href="#aboard">Board</a><a href="#stores">Buy supplies</a><a href="#loading">Load safely</a><a href="#condensing">Condenser</a>
+<a href="#watch">Raise steam</a><a href="#run">Take the helm</a><a href="#dials">Navigate</a>
+<a href="#live">Live aboard</a><a href="#galley">Cook</a><a href="#fit">Refit</a><a href="#help">Trouble</a><a href="#remove">Withdraw</a>
+</nav>
+</header>
+<main>
+<section id="install">
+<a class="back" href="#top">Top ↑</a><small>01 / Before you sail</small>
+<h2>Protect your career</h2>
+<aside><strong>Start a new career in an unused slot.</strong> Keep earlier careers with the exact versions that saved them. Make a manual backup before changing plugins. See <a href="Installation.md">installation and recovery</a> and the <a href="Compatibility.md">compatibility matrix</a>.</aside>
+<ol>
+<li>Quit Sailwind. Copy the entire save folder, including numbered backups, somewhere safe outside the game. Back up your profile separately. Profiles usually share <code>%USERPROFILE%\AppData\LocalLow\Raw Lion Workshop\Sailwind</code>.</li>
+<li>Fit the Windows x64 BepInEx 5 loader once. Tests used Windows Sailwind 1.0.7, Steam build 27660374, with BepInEx 5.4.23.5. Other builds are unverified. If the log reports a missing game API, quit without saving.</li>
+<li>Extract Puffin-Bundle-0.6.0.zip outside the game. Copy BepInEx into the folder with Sailwind.exe. Or install the two separate ZIPs as described in the <a href="Install.html">one-page guide</a>. Use one method only. Check the log for both plugins. Keep them installed until <a href="Withdrawal.md">withdrawal</a>.</li>
+<li>Start a new Aestrin career and sail to Siren Song. With the optional New Beginnings mod, choose Siren Song as a starting port. Select the Cog to try the purchase or Puffin to begin as her owner.</li>
+</ol>
+<article>
+
+<div><h3>Choose a watch</h3>
+<p>Press <kbd>F8</kbd> in normal play. <b>Standard</b> matches the figures below. Leisure eases fuel and water demand. Simulation increases them. Adjusting a slider creates a custom setting. Press <b>Custom</b> to recall your last saved combination. The first time, it loads Standard with larger readouts.</p>
+<p>In <b>Cabin sound</b>, choose how much to muffle each source with the door and windows shut. Off keeps outside levels. The sliders affect machinery, exhaust, pumps, wind, rain, water and other ambience separately.</p>
+<p>For a quieter wheelhouse, turn off <b>Instrument overlays</b> to hide floating readings when you look at the gauges, compass, clock and machinery. Turn off <b>Tutorial popups</b> to silence Puffin’s on-use instructions, confirmations and instrument reports. Either switch works on its own. The needles, outlines, sounds and automatic machinery warnings keep working.</p>
+<p>Use <b>Large readouts</b> for the navigation notices. Set bell and machinery volume separately. The pump switch controls an installed upgrade. Choose <b>Save &amp; close</b> to apply changes to this profile, or <b>Cancel</b> to discard edits.</p>
+<p class="note">Your settings are kept in <code>BepInEx\config\net.steampacket.puffin.cfg</code>.</p>
+</div></article>
+</section>
+
+<section id="aboard">
+<a class="back" href="#top">Top ↑</a><small>02 / Alongside</small>
+<h2>Find the green board</h2>
+<p>New captains can work contracts or trade privately and change the proceeds into gold before buying. Keep some working capital in Aestrin crowns. For a shorter start, New Beginnings 1.11.3 offers starting currency overrides. Choose Siren Song, a cog, 90 gold and a separate purse for supplies. Check the whole quay if the cog occupies the usual sale berth. Choosing Puffin directly skips the sale.</p>
+<p><b>Name your ship.</b> With Puffin purchased and moored, press <kbd>F8</kbd> and select <b>Nameboards</b>. Use the panel keys for up to 16 letters, numbers, spaces, apostrophes and hyphens, including at least one letter. Save and close, then save the career. Check both quarters on the way ashore. The registers and trading papers still identify a Puffin-class hull.</p>
+<article><div>
+<h3>Buy the launch</h3>
+<p>Check both quays at Siren Song. If your starting cog is near the equipment stall, walk away from it past the produce stall and check the opposite berth. Look for the dark funnel, tall mast and wooden wheelhouse. Stand beside the opening in the forward rail and aim at the green board over the hatch.</p>
+<p>Use <kbd>F</kbd> to buy for <b>90 gold</b>. The board disappears when the sale goes through. You keep your other ship. Bring Aestrin Crowns for stores.</p>
+</div>
+
+</article>
+<aside><strong>Controls.</strong> <kbd>F</kbd> means use or pick up. <kbd>R</kbd> is the alternate action, including buying loose goods at a shop. Follow the on-screen prompts if you changed your bindings. Facing the bow, port is left and starboard is right.</aside>
+<article>
+<div><h3>Step aboard</h3>
+<p>Use the brass T handle beside the gate to extend the gangboard while alongside. The boiler is amidships. Go aft to the wheelhouse and enter through the starboard sliding door.</p>
+<p>Pick up the rolled booklet behind the retaining rail above the port bunk. Scroll through its ten illustrated pages. To return it, point toward the back of the shelf above the rail and use the place prompt.</p>
+</div></article>
+<p>The launch comes with two sails, a shovel, a hand pump, a cooking range, navigation instruments, two bells, lighting, the booklet, 25 kg of coal, 160 kg of water in the boiler and 120 L in the reserve.</p>
+</section>
+
+<section id="stores">
+<a class="back" href="#top">Top ↑</a><small>03 / The chandler</small>
+<h2>Buy your outward and return supplies</h2>
+<p>Siren Song is the home station. At other ports check the provisions merchant before accepting a long contract. The <b>Steam stations</b> section in <code>net.steampacket.puffin.cfg</code> lets you enable sacks and casks independently for Gold Rock City, Dragon Cliffs, Happy Bay and Fort Aestrin. <b>CoastalTrade</b> covers Fey Valley, Neverdin and Al’Nilem together. Restart after changes. Eligible shops still need free space, stock and opening hours. Carry enough to reach a second port.</p>
+<article>
+<div><h3>Coal and fresh water</h3>
+<p>Walk toward the centre of the settlement. At the covered stall with apples, carrots and fish, aim at a sack and press <kbd>R</kbd> to pay. Carry it to the engine recess on the starboard side.</p>
+<p>Use the sack on the bunker beside the boiler. Tap for <b>6.25 kg</b> or hold to continue. Look away to stop. The bunker takes 120 kg. An empty sack disappears. Keep unused coal for later or check the shop’s resale offer.</p></div></article>
+<article><div><h3>Fill the reserve</h3>
+<p>Ask for <b>Boiler Water</b> at the provisions stall. A 60 L cask at Siren Song costs 15 crowns on Standard. Return it empty for 12. Keep the 12-crown deposit separate from the cost of water. Aim the cask at the green inlet beside the engine well. Ordinary fresh water also works there in a pinch. Tap for <b>up to 9 L</b> or hold to pour. A full barrel holds 60 L. The tank holds 600 L. The barrel remains when empty.</p>
+<p>Before you cast off at Siren Song, look beyond the bow for crossing boats. If the shaft turns but the launch barely moves, close the regulator and check for a hull caught against the bow or a stern rubbing the quay. Wait for a clear gap.</p>
+<p>Set drinking water and food aside. Mission barrels stay sealed. Leave space for spare provisions and allow for the return trip, contrary winds and harbour manoeuvres.</p>
+</div>
+
+</article>
+<div class="parallel"><div><h3>Budget a job</h3>
+<p>At an opening quote of 8 Crowns per sack, coal costs 0.32 Crowns per kg. With the cask returned, feedwater costs 0.05 crowns per litre. Check the current offer and combine compatible jobs.</p>
+<p>Enter amounts in one currency. For freight use the payout. For goods use sale proceeds less the purchase price. The example uses a posted 39-Crown offer and assumed consumption. It excludes food, equipment and other expenses.</p>
+<p>Check <a href="Merchants.md">the chandler’s regional prices and restock guide</a>. Set aside enough cash to buy whole containers even if you only count what you burn.</p></div>
+<form id="costs"><fieldset><legend>Cost of a passage</legend>
+<label>Pay or trading margin <input name="pay" type="number" min="0" step="any" value="39" required></label>
+<label>Price per 25 kg sack <input name="sack" type="number" min="0" step="any" value="8" required></label>
+<label>Coal burned in kg <input name="kg" type="number" min="0" step="any" value="20" required></label>
+<label>Net cost of 60 L <input name="barrel" type="number" min="0" step="any" value="3" required></label>
+<label>Litres lost <input name="litres" type="number" min="0" step="any" value="80" required></label>
+<output aria-live="polite">Coal costs 6.40 (16.4% of pay). Water costs 4.00. That leaves 28.60.</output>
+<noscript>Enable JavaScript to calculate new figures.</noscript>
+</fieldset></form></div>
+<article id="loading">
+
+<div><h3>Load freight low and evenly</h3>
+<p>Stand beside the hatch with empty hands. Use <kbd>F</kbd> on a board to open or close the whole hatch. With loose boards fitted, <kbd>R</kbd> handles one board. Work from the side deck and clear the full sweep. Open both forward boards to reach the ladder.</p>
+<p>Take a job at the mission office or buy freight at market. Lower each case into clear space and slide it into position. Alternate port and starboard. Stow dense cargo on the floor close to the centre of the hold. Keep the ladder, mooring leads, engine steps and door clear. Close the hatch before casting off.</p>
+</div></article>
+<h3>Read how she floats</h3>
+<p>Check the painted scales near the bow and stern on both sides in calm water. The numbers show decimetres above the keel. The long stroke by <b>10</b> reads 1.00 m. A short tick adds 5 cm. Average the two sides at each end. The marks show how deep the boat sits. You can overload her.</p>
+<table>
+<thead><tr><th>Sample load in calm water</th><th>Bow</th><th>Stern</th></tr></thead>
+<tbody><tr><td>As purchased</td><td>0.80 m</td><td>1.07 m</td></tr>
+<tr><td>3 tonnes, low and balanced</td><td>1.04 m</td><td>1.02 m</td></tr></tbody>
+</table>
+<p>For ordinary coastal work plan around <b>two tonnes of loose weight</b>, counting provisions and furniture. In worsening seas keep to <b>1.6 tonnes or less</b>, low in the hold. Keep the hatch shut and its top clear. Postpone a heavy passage before a gale. A low, balanced three-tonne load leaves little margin with full stores and heavy fittings. Reserve it for sheltered, settled conditions. Bulky freight can fill the hold much sooner.</p>
+<aside><strong>If she sits low at the bow</strong>, move some weight aft and down. A high stern can lift the screw out of a trough. Ease steam if the shaft races without a matching increase in speed. Shorten sail early. Avoid holding steep waves on the beam and head for shelter before conditions worsen.</aside>
+</section>
+
+<section id="watch">
+<a class="back" href="#top">Top ↑</a><small>04 / A cold start</small>
+<h2>Raise steam at the quay</h2>
+<p>Print the <a href="QuickStart.html">one-page watch card</a> for your first departure. Follow the direction of steam and water on the <a href="Diagram.html">engineering plates</a> before opening the stop.</p>
+<p>Coal burns on the grate. Draught lets air through the fire. Heat turns boiler water into steam. The regulator admits that steam to the engine. With the factory exhaust, steam leaves the boat, so the boiler needs both fuel and replacement water.</p>
+<article>
+<div><h3>Start with the boat tied up</h3>
+<ol>
+<li>Leave the red stop shut and the reverser in neutral. Step down beside the boiler on the starboard side. Press <kbd>F</kbd> on the pressure dial for water, coal and pressure readings.</li>
+<li>Check the boiler water. For a first cold start aim near 150–160 kg. If needed, use the pump as described below.</li>
+<li>Open the furnace door fully. Take the shovel. Use the bunker, then the open firebox. Six loads from empty put 12 kg on the grate. Return the shovel to its rack.</li>
+</ol></div></article>
+<div class="parallel"><div>
+<h3>Light the grate</h3>
+<ol start="4">
+<li>Tap <kbd>F</kbd> on the draught control below the door until fully open (100%). Press the red striker, check the flame and close the door.</li>
+<li>Wait for <b>5–6 bar</b> on the pressure dial. This takes several minutes. From full draught press <kbd>R</kbd> twice for 65%. Replenish the fire to 10–12 kg. Close the door again.</li>
+<li>Check the boiler water, return the shovel and shut the engine inspection grating. Steam cannot be admitted while the grating is open.</li>
+</ol></div><div>
+<h3>Feed the boiler</h3>
+<p>With empty hands, hold <kbd>F</kbd> on the little lever beside the water glass. Keep looking at it for one full stroke, about 1.1 seconds. Release between strokes. Each moves up to 9 L from the tank into the boiler. Cold feed briefly lowers pressure.</p>
+<p>Compare the tank in litres with the boiler in kilograms. Adding water at the green inlet replenishes the tank. Pumping raises the boiler level.</p>
+</div></div>
+<aside><strong>Watch the glass.</strong> Below 64 kg of boiler water, feed immediately. At 32 kg the fire goes out and steam cuts off. Refill the tank, pump above 64 kg and relight. The pressure relief valve opens at 7 bar and shuts at 5.8 bar. Reduce draught if you keep losing steam.</aside>
+</section>
+
+<section id="run">
+<a class="back" href="#top">Top ↑</a><small>05 / Manoeuvring</small>
+<h2>Take the helm</h2>
+<article>
+<div><fieldset><legend>Before you slip the lines</legend>
+<label><input type="checkbox">Freight secure, hatch clear and shut</label>
+<label><input type="checkbox">Drinking water, food, fuel and feedwater aboard</label>
+<label><input type="checkbox">Sails furled, anchor stowed, gangboard in</label>
+<label><input type="checkbox">Grating shut, boiler fed, steam at 5–6 bar</label>
+<label><input type="checkbox">Trip log reset and course checked</label>
+<label><input type="checkbox">Wheel centred, clear way ahead or astern</label>
+</fieldset></div>
+
+</article>
+<p>Check traffic and sound the whistle with a short pull on the long starboard cord. It uses live steam. Hold <kbd>F</kbd> for the blast, then release it or look away. A cold boiler gives no sound. The note strengthens with pressure. At bow and stern use the smaller eye above each fairlead with empty hands. Check that both ropes are free. Return to the wheel promptly.</p>
+<table>
+<thead><tr><th>Control</th><th>Use <kbd>F</kbd></th><th>Alternate <kbd>R</kbd></th></tr></thead>
+<tbody>
+<tr><td>Red stop</td><td>Open to admit steam or shut to isolate</td><td>—</td></tr>
+<tr><td>Reverser</td><td>Astern → neutral → ahead</td><td>Ahead → neutral → astern</td></tr>
+<tr><td>Regulator</td><td>Open one step</td><td>Close one step</td></tr>
+<tr><td>Draught at boiler</td><td>Open one step through 0, 7, 38, 46, 58, 65, 70 and 100%.</td><td>Close one step. Stop at 7% to bank the fire or 0% to shut the draught.</td></tr>
+</tbody></table>
+<p>Aim at a lever with empty hands. Each tap moves it one step. The levers stop at their ends. The regulator has marks at <b>0, 25, 32, 45, 70 and 100%</b> on atmospheric exhaust and <b>0, 25, 28, 40, 45, 70 and 100%</b> when condensing. From ahead press <kbd>R</kbd> once for neutral, wait for zero RPM and press <kbd>R</kbd> again for astern. The regulator closes when you enter neutral.</p>
+<p>Open the stop, then select the direction with the most clearance. Start with one regulator click. Steer with the native wheel. Use the white handle to find centre. In clear water try 45% regulator with 65% draught. Allow roughly 5 to 5½ knots when loaded in still water. For economy try 32% with 46% draught.</p>
+<p><b>Example departure.</b> At the ordinary Siren Song sale berth the bow points roughly northeast, the stone quay to port. In a loaded trial toward Fey Valley, 45% ahead and a turn to starboard brought the bow around to 129° in about 48 seconds. Watch the stern swing and steer for clear water. A long reverse here takes you toward the end of the quay. This heading covers only the initial turn. A New Beginnings start may berth you facing the other way.</p>
+<p><b>Leaving after a refit.</b> If the bow points into the next corner of the quay, check for room astern first. With the quay to port, try a short burst astern with the wheel to port. Select neutral as the bow starts to swing out. Let the shaft stop, then go ahead with the wheel to starboard. In the fitted trial the bow swung from 41° to 51° during the backing manoeuvre. Allow for coasting and keep watching the stern.</p>
+<aside><strong>Emergency stop</strong> &nbsp; Press <kbd>Backspace</kbd> aboard to cut steam. The shaft and launch coast. For an ordinary stop select neutral. Wait for zero RPM before selecting the opposite direction. If isolated, open the red stop first. Apply reverse power gently and leave room to stop.</aside>
+<p>Make a firing round after about four real minutes on Standard, sooner under heavy load. Check the course and leave sea room before going forward. Refill the grate and work the pump according to the readings. At cruise a starting estimate is three shovelfuls and four hand strokes per five minutes.</p>
+</section>
+
+<section id="dials">
+<a class="back" href="#top">Top ↑</a><small>06 / Navigation</small>
+<h2>Keep the watch</h2>
+<article>
+
+<div><h3>Compass and shaft speed</h3>
+<p>Let the 32-point rose settle after a turn. Aim at the bowl for heading in degrees. Press <kbd>F</kbd> to light or extinguish the binnacle. The cabin lamp works separately.</p>
+<p>The right dial on the engine panel reads shaft revolutions per minute, from 0 to 400. Aim at the dials for turns and direction. Use them to check boiler water, reserve, pressure and coal. Shaft RPM can rise while the hull slows if a swell lifts the screw.</p>
+</div></article>
+<article>
+<div><h3>Clock, log and bell</h3>
+<p>The cabin clock keeps zero-meridian time, as on a native pocket watch. Use it for a 24-hour reading. Local sun time runs four minutes ahead per degree east and four minutes behind per degree west.</p>
+<p>The two rows below the clock count total and trip nautical miles over ground, including reverse travel. Press the small red button to reset the trip alone. A winding route can exceed the distance on an offer.</p>
+<p>With empty hands, press <kbd>F</kbd> on the short cord beside the clock or the bell on the port side of the foremast. Each pull gives one stroke at that bell. See <a href="Instruments.md">the instrument guide and bell recording credit</a>.</p>
+</div>
+
+</article>
+<article>
+
+<div><h3>Set the auxiliary sails</h3>
+<p>Check the masthead wind indicator. Use the Stay and Gaff halyards to raise each sail. Ease its sheet until the cloth starts to shake, then trim in just enough to fill it. Shorten sail early if the boat heels. A working engine still needs water and fuel when the sails are helping.</p>
+<p>If the engine trips, select neutral, isolate it and check your course before setting canvas.</p>
+</div></article>
+</section>
+
+<section id="live">
+<a class="back" href="#top">Top ↑</a><small>07 / Harbour and cabin</small>
+<h2>Secure the launch</h2>
+<div class="parallel">
+<div><h3>At the dock</h3>
+<p>Approach slowly and coast nearly to a stop. Pick up a line end and target a free dock post. Use its adjuster to take up slack. Secure bow and stern. Deploy the gangboard once alongside.</p>
+<p>Take the freight to the correct receiving office and check the payment. Replace what you used. With the engine in neutral, shut the red stop, close the draught and check the fire, pressure, water and bilge.</p></div>
+<div><h3>At anchor</h3>
+<p>Stop over suitable ground. Use the bow windlass. In keyboard winch mode, hold <kbd>W</kbd> to pay out and <kbd>S</kbd> to haul. Allow plenty of scope within 35 m. The anchor needs bottom contact and more than 9 m out. Let Puffin drift back or ease astern briefly so that the cable leads forward. Stop the engine and check for a steady <b>Set</b> indication. <b>Out</b> only means that the cable has been paid out.</p>
+<p>Look for <b>Set</b> before leaving the wheel. Confirm <b>Stowed</b> before departure. Use the aft bilge pump if needed.</p></div>
+</div>
+<article>
+<div><h3>Furnish the wheelhouse</h3>
+<p>Look for the pale outline around a usable handle, lever or door. With empty hands, shelves and worktops stay quiet. Hold a small item to place it. The boiler, controls and instruments still show live readings.</p>
+<p>Extend the folding table. With a chart in hand, aim at the extension for the placement prompt. Stow the chart and fold the table clear before moving furniture. Aim at a free wall for a purchased shelf or pennant.</p>
+<p>Use the upright brass pull on the aft edge of the starboard doorway to close it from inside. To close the lowered starboard window, step right of the wheel and aim near its right jamb, clear of the compass. Closing the windows and door muffles wind, water and machinery.</p></div></article>
+<div class="parallel">
+
+
+</div>
+<article id="galley">
+
+<div><h3>Cook on the cabin range</h3>
+<p>From the helm turn to face the stern. Find the short black stove with a flue beside the chart table. The cupboard under the light worktop holds provisions. Fold the chart leaf for easier access.</p>
+<ol>
+<li>Bring ordinary stove firewood and a cookable portion of food. Buy them or use your own supplies. Boiler coal belongs in the bunker.</li>
+<li>Use <kbd>F</kbd> to pick up a stick. Aim at the black range and use <kbd>F</kbd> again. It lights automatically. Listen for the fire.</li>
+<li>Pick up the food and use <kbd>F</kbd> on the hotplate. Only one dish fits. Watch it change colour. Aim at the food to read its condition and pick it up as soon as it is cooked.</li>
+</ol>
+<p>A slice of eel can cook on one charge. A larger fish may need more. Let the first stick burn out, then aim the next at the exposed edge of the range. Food can burn if left on the ring. Take it off before sleeping. Cooking can continue after a reload.</p>
+</div></article>
+<p>Sleep in the bunk only once secure. Leaving, sleeping and reloading isolate the machinery. A hot boiler can still hold pressure. If Puffin inverts or sinks, steam admission and the draught shut automatically. After recovery check the bilge, water level, controls and remaining fire before restarting. On waking, check your position, lines or anchor, boiler water, tank, fire and fuel before relighting or admitting steam.</p>
+</section>
+
+<section id="fit">
+<a class="back" href="#top">Top ↑</a><small>08 / The shipyard</small>
+<h2>Choose your next improvement</h2>
+<h3>A watch with two tonnes aboard</h3>
+<p>Use these starting orders on Standard and adjust to the glasses. The figures are one-hour still-water calculations with a 480 L reserve and rounds every four minutes. The bypass only applies if the shaft pump is fitted. A higher bypass sends less water to the boiler.</p>
+<table><thead><tr><th>Exhaust</th><th>Regulator</th><th>Air</th><th>Bypass</th><th>Knots</th><th>Coal kg/h</th><th>Water L/h</th></tr></thead><tbody>
+<tr><td>Open</td><td>45%</td><td>65%</td><td>50%</td><td>5.53</td><td>63.3</td><td>375</td></tr>
+<tr><td>Open, economical</td><td>32%</td><td>46%</td><td>60%</td><td>4.84</td><td>44.8</td><td>243</td></tr>
+<tr><td>Condensing</td><td>40%</td><td>58%</td><td>60%</td><td>5.50</td><td>56.5</td><td>12</td></tr>
+<tr><td>Condensing, economical</td><td>28%</td><td>38%</td><td>70%</td><td>4.69</td><td>37.1</td><td>10</td></tr>
+</tbody></table>
+<p>The 120 L supplied with the launch will not cover an hour on open exhaust. Allow for warming up, the whistle, manoeuvres and the weather. Keep checking the boiler after fitting a condenser. A return that suited open exhaust can steadily overfill it.</p>
+<h3>Paint and lettering</h3>
+<p>For a working packet, try tar black above copper, an ochre stripe and varnished upper works. For a harbour launch, try deep bottle green with cream trim. Use the yard’s ordinary paint and sail choices. The two brass plates record Yard No. 001 and Engine No. 001 of 1865. The Siren Song firm and its numbering are fictional.</p>
+<article>
+<div><h3>Order a refit</h3>
+<p>Enter a compatible shipyard’s marked water with Puffin alone. Isolate the engine and use the yard papers. Preview the parts you want, check the cost and confirm, or cancel to revert. Save outside the yard after release.</p>
+<p>The <b>rainwater collector</b> adds 15 kg. Its roof gutters feed the reserve in local rain while you are aboard. Keep a barrel for dry weather.</p>
+</div></article>
+<article>
+<div><h3 id="condensing">Fit the surface condenser</h3>
+<p>Siren Song sells Puffin and her supplies. For machinery, sail to <b>Fort Aestrin</b>, Gold Rock City or Dragon Cliffs. At the native yard open <b>Other</b> and select <b>Surface condenser</b>. Check the full cost including admission before you confirm. Exchange rates change. Stow cargo clear of the hatch, supports and working deck. Replace every board and close the hatch before changing its fittings. Canvas, timber or an open deck change the weight carried above the engine.</p>
+<p>The condenser adds 135 kg under the inspection grating. Keep the engine isolated while inspecting, then shut the grating. The separate <b>180 kg wing bunker</b> adds 21 kg beside the main bunker. Use the same shovel. Reduce your coal to 120 kg before changing back.</p></div></article>
+<article>
+<div><h3>Change over at the engine</h3>
+<ol>
+<li>Raise steam as usual. Use <kbd>F</kbd> on the short lever below the vacuum dial to select <b>CONDENSING</b>. You can switch back to <b>ATMOSPHERE</b> at any time.</li>
+<li>From full draught press <kbd>R</kbd> three times on the air control for 58%. Engage ahead as usual. From a shut regulator press <kbd>F</kbd> three times for 40%. Try 28% with 38% air for a slower watch.</li>
+<li>Once the shaft turns, listen for a softer exhaust. The vacuum needle rises and water shows in the small hotwell glass. At rest the shaft pump stops. A low vacuum at rest is normal.</li>
+<li>Watch the boiler. The condenser returns warm water to the <b>tank</b>. You still have to feed the boiler. Keep pumping or adjust your optional feed pump. Carry extra water for the whistle, relief valve and bypass.</li>
+</ol></div></article>
+<aside><strong>If the exhaust gets loud again</strong> check the vacuum, ease the regulator and look for cooling discharge to starboard. Excess steam vents when cooling cannot keep up. Select atmosphere to continue on the ordinary 45% regulator and 65% draught setting. The ordinary shutdown still applies.</aside>
+<h3>Bank the fire for a short stop</h3>
+<p>Once made fast, close the stop. With fuel still on the grate use alternate action on the damper until it reads 7%. A small fire consumes fuel and can still vent steam. Close the damper fully for normal shutdown. Sleeping advances the fire and cooling. No one adds coal while you sleep.</p>
+<h3>Adjust the eccentric feed pump</h3>
+<p>The 28 kg pump runs off the shaft. Find the little brass handwheel just aft of the boiler on the starboard side. It starts at <b>100% bypass</b>, returning all water to the tank. Press <kbd>F</kbd> to lower the return by ten percentage points and <kbd>R</kbd> to raise it.</p>
+<p>Try 50% return at 45% regulator, or 60% return at 32% regulator. Check the boiler after a minute. If the level falls, reduce the return. If it climbs too quickly, increase the return. Check again every time you change speed. Use the hand pump at rest. See <a href="Engineering.md">the engineering watch</a> for the water balance.</p>
+<h3>Paint, canopy, derrick and sails</h3>
+<p>Use the paint channels and fittings to change the finish and deck gear. Check the yard’s clearance warning when adjusting sails. A low gaff can foul the wheelhouse. To restore the original rig, use the small wide gaff at 7.910 m and scale 0.862, and jib at 6.726 m and scale 0.572. Check the sheet limits.</p>
+</section>
+
+<section id="help">
+<a class="back" href="#top">Top ↑</a><small>09 / Troubleshooting</small>
+<h2>When something stops working</h2>
+<details open><summary>The regulator refuses to open</summary>
+<p>Board Puffin, clear the yard and close the engine grating. Check the boiler water and pressure. Open the red valve and engage a direction. If the reverser refuses, wait for zero RPM. Check that sails, lines and anchor are clear before applying power.</p></details>
+<details open><summary>The fire has died</summary>
+<p>Isolate. Pump above 64 kg if low water tripped the engine. Replenish the bunker and grate, open the draught, press the striker and check for rising pressure. Give cold feedwater time to heat.</p></details>
+<details open><summary>The boiler level keeps dropping</summary>
+<p>Check the green reserve glass and refill the tank if necessary. Watch the lever through one full hand stroke. For a fitted pump check the bypass, shaft speed and <b>Allow fitted pump</b> in <kbd>F8</kbd>. A full tank alone cannot raise the boiler level.</p></details>
+<details open><summary>The shaft races but speed falls</summary>
+<p>Ease the regulator. Read the marks in sheltered water, lower high cargo and bring a bow-heavy load aft. Check the bilge. If waves keep uncovering the screw, change course or seek shelter.</p></details>
+<details open><summary>The range does not respond</summary>
+<p>Hold a single piece of purchased firewood or cookable food. Fold the chart leaf and aim at the black plate. Take an existing dish off before adding another. A stick already burning must finish before you add the next. Boiler coal and sealed freight cannot fuel the range.</p></details>
+<details open><summary>The sale board is missing</summary>
+<p>Check Siren Song first. An owned Puffin remains where she was saved. If registration fails, exit without saving and look in BepInEx/LogOutput.log for “Steamwind API 1 ready” and “Loading [Puffin 0.6.0]”. Check for errors after those lines. They confirm loader activity only. Verify the game build, both plugin files and possible conflicts in slots 243–247.</p></details>
+</section>
+
+<section id="remove">
+<a class="back" href="#top">Top ↑</a><small>10 / Recovery</small>
+<h2>Withdraw before uninstalling</h2>
+<aside><strong>Withdrawal gives up the vessel, installed equipment and machinery stores without refund.</strong> For a normal break, save the game and keep the plugin installed.</aside>
+<ol>
+<li>Keep both matching plugins installed. Restore them first if you removed them prematurely. With the game closed, back up every current slot and its numbered backups.</li>
+<li>In each affected slot, visit the launch so cached items return. Move or deliver freight. Remove the dish from the range and let the firewood burn out. Empty the cupboard and drawers. Take <b>every loose item</b> ashore or aboard another owned boat, including the booklet above the bunk, wall furnishings, bought tools and containers. Return the original shovel to its rack. Moor, isolate and stand on solid ground ashore outside the shipyard with empty hands.</li>
+<li>Wait for any save to finish. Press <kbd>Left Ctrl</kbd> + <kbd>Left Shift</kbd> + <kbd>F10</kbd> twice within nine seconds. The first press shows a warning. Stay put. A guarded save checks the actual cargo list, including cached goods. If refused, unload the remaining items and try again.</li>
+<li>Stay ashore with empty hands throughout both saves. Wait for <b>Withdrawal saved</b>. If confirmation is missing or you see <b>Withdrawal not confirmed</b>, stop. Keep both plugins, quit without saving and check the <a href="Compatibility.md">backup and recovery steps</a>. After a confirmed withdrawal, use <b>Esc → Quit Game → Quit</b> promptly. The dialog mentions saving. The cleared save stayed unchanged on exit in the tested version. Do not continue playing or start a separate save. Repeat with both plugins installed for every other affected slot. Only after every affected slot reports <b>Withdrawal saved</b>, quit and remove the Puffin folder. Only remove Steamwind once no vessel depends on it. Retain the backups.</li>
+<li>Load the current cleared slot. An earlier numbered backup still needs the corresponding plugin. Coal containers left in the world use native basket identities after removal. The booklet reverts to a navigation manual. Return empty boiler-water casks before withdrawal to recover their deposit.</li>
+</ol>
+<h3>Recover from an interrupted removal</h3>
+<p>If a save hangs, quit without saving. Restore the matching plugins and your manual backup in its original slot. Any numbered autosave from before withdrawal also needs its matching plugins. Make manual backups before installing or withdrawing the ship. The optional <code>Safety / CopyOnWithdrawal</code> setting is off by default. It covers only the slot being retired and up to five native backups.</p>
+</section>
+</main>
+<footer>
+<p><a href="Installation.md">Release and recovery</a> &nbsp; · &nbsp; <a href="Compatibility.md">Compatibility</a> &nbsp; · &nbsp; <a href="Merchants.md">Markets</a> &nbsp; · &nbsp; <a href="Engineering.md">Engineering</a> &nbsp; · &nbsp; <a href="Instruments.md">Instruments</a> &nbsp; · &nbsp; <a href="SoundCredits.md">Recordings</a></p>
+<p class="note">For Sailwind gameplay only. This independent mod requires your own copy of the game. Cover illustration by the project. See the <a href="Diagram.html">original engineering plates</a> for controls and pipework.</p>
+</footer>
+<script>
+const form = document.getElementById("costs");
+const result = form.querySelector("output");
+function quote(){
+  const fields = Array.from(form.querySelectorAll("input"));
+  if (fields.some(input => !input.validity.valid)) {
+    result.textContent = "Fill in every field with a number of zero or more.";
+    return;
+  }
+  const [pay, sack, kg, barrel, litres] = fields.map(input => input.valueAsNumber);
+  const coal = sack * kg / 25;
+  const water = barrel * litres / 60;
+  const balance = pay - coal - water;
+  const share = pay > 0 ? " (" + (100 * coal / pay).toFixed(1) + "% of pay)" : "";
+  result.textContent = Number.isFinite(balance) ? "Coal costs " + coal.toFixed(2) + share +
+    ". Water costs " + water.toFixed(2) + ". " + (balance < 0 ? "Shortfall of " : "That leaves ") +
+    Math.abs(balance).toFixed(2) + "." : "Check the amounts and try again.";
+}
+form.addEventListener("input",quote);
+form.addEventListener("submit",event => {event.preventDefault(); quote()});
+quote();
+</script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puffin — Steam Launch · Quick start · 0.6.0</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#113739;--paper:#fffdf4;--red:#91381e;--rule:#ab9c7f}
+body{font:16px/1.43 system-ui,sans-serif;color:var(--ink);background:#eae5d8;margin:0}
+main{width:min(100%,60rem);margin:1.6rem auto;padding:2.4rem 3rem;background:var(--paper);box-shadow:0 5px 34px #13373915}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.1}
+h1{font-size:3.1em;letter-spacing:-.047em;margin:.085em 0}
+h2{font-size:1.53em;letter-spacing:-.02em;margin:0 0 .27em}
+header{display:flex;justify-content:space-between;align-items:center;gap:1em;border-bottom:4px double var(--ink);padding-bottom:.9em}
+header svg{display:block;width:7em;height:auto;flex:none}
+small,h3,footer{font:bold .75em/1.3 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.11em}
+small,h3,strong{color:var(--red)}
+kbd{font:700 .9em/1 system-ui,sans-serif;display:inline-block;border:1px solid #68766d;border-bottom-width:2px;padding:.13em .33em .2em;border-radius:.25em;white-space:nowrap}
+p+p{margin-top:.52em}
+section{margin-top:.94em}
+.install{border-bottom:1px solid var(--rule);padding-bottom:1em}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:2.3em}
+.columns section{margin-top:1.15em}
+.num{display:inline-block;margin-right:.4em;color:var(--red);font-size:.8em;vertical-align:.075em;font-variant-numeric:tabular-nums}
+table{width:100%;font-size:.95em;border-collapse:collapse;margin:.55em 0;text-align:right;font-variant-numeric:tabular-nums}
+th,td{border-bottom:1px solid var(--rule);padding:.25em .38em}
+td:first-child,th:first-child{text-align:left;padding-left:0}
+th{font-size:.91em}
+aside{margin-top:1.25em;border-block:3px double var(--red);padding:.84em 0;display:grid;grid-template-columns:1fr 1fr;gap:2.3em}
+h3{margin-bottom:.35em}
+footer{display:flex;gap:.85em;justify-content:space-between;padding-top:1em}
+a{color:inherit;text-underline-offset:.25em}
+@media screen and (max-width:760px){
+body{font-size:1rem}
+main{margin:0;padding:1.25em}
+.columns,aside{display:block}
+aside div+div{margin-top:1em}
+header svg{width:4.5em}
+h1{font-size:2.25em}
+footer{flex-wrap:wrap}
+}
+@page{margin:11mm}
+@media print{
+body{font:10.1pt/1.31 Arial,sans-serif}
+main{box-shadow:none;background:white;margin:0;width:100%;padding:0}
+footer,small,h3{font-family:Arial,sans-serif}
+a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div>
+<small>Puffin — Steam Launch &nbsp; / &nbsp; Quick start &nbsp; / &nbsp; 0.6.0</small>
+<h1>Your first departure</h1>
+<p>Siren Song, Aestrin &nbsp; · &nbsp; Standard settings &nbsp; · &nbsp; Factory exhaust</p>
+</div>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" stroke-linejoin="round" stroke-linecap="round">
+<title>The captain · Atlantic puffin in breeding plumage</title>
+<defs>
+<linearGradient id="brass" x1="10%" x2="81%" y2="100%"><stop offset="0%" stop-color="#ca7b31"/><stop offset="19%" stop-color="#fff9e8"/><stop offset="35%" stop-color="#E8B65D"/><stop offset="50%" stop-color="#b9702b"/><stop offset="67%" stop-color="#ffe195"/><stop offset="84%" stop-color="#a25820"/><stop offset="100%" stop-color="#E8B65D"/></linearGradient><linearGradient id="navy" x2="0%" y2="100%"><stop offset="0%" stop-color="#233f4c"/><stop offset="63%" stop-color="#172a35"/><stop offset="100%" stop-color="#07141f"/></linearGradient><linearGradient id="cheek" x2="90%" y2="95%"><stop offset="0%" stop-color="#fffbee"/><stop offset="50%" stop-color="#fff6e3"/><stop offset="100%" stop-color="#9bbcc0"/></linearGradient><linearGradient id="bill" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffad4f"/><stop offset="43%" stop-color="#f97031"/><stop offset="82%" stop-color="#ce381b"/><stop offset="100%" stop-color="#972a20"/></linearGradient>
+</defs>
+<g id="captain">
+<g id="plumage">
+<path d="M61 476C61 419 100 357 135 318C76 196 138 96 259 98C331 100 389 163 384 247Q379 308 337 337C335 378 397 404 393 474C329 513 138 519 61 476Z" fill="url(#navy)" stroke="#101F27" stroke-width="6"/><path d="M100 416Q151 348 150 324Q162 369 131 387L152 376Q139 391 100 416M83 464Q130 411 147 410L120 435L160 421L134 453Z" fill="#36525c"/><path d="M174 390Q254 433 348 366Q393 419 393 474Q345 508 221 506Q212 438 174 390Z" fill="url(#cheek)" stroke="#101F27" stroke-width="4"/><path d="M192 399Q274 431 351 376L329 399L344 397L304 417L318 422Q260 440 192 399Z" fill="#7ea0a6"/><path d="M182 186C124 211 122 311 190 339Q250 370 311 317Q384 278 359 212C345 176 323 160 289 177C265 196 247 159 182 186Z" fill="url(#cheek)" stroke="#101F27" stroke-width="4"/><path d="M144 239Q141 318 222 328Q249 336 305 312Q252 369 191 336Q139 311 144 239Z" fill="#82a7ad"/><path d="M158 270Q165 305 203 312M160 284Q173 311 195 314M172 301Q200 335 266 311M178 317Q200 340 246 329M164 240Q183 191 230 197" fill="none" stroke="#8da9af" stroke-width="3"/>
+</g>
+<g id="eye">
+<path d="M273 194Q256 225 280 250Q251 249 237 235Q225 216 245 205Z" fill="#101F27"/><path d="M249 239Q228 266 192 270Q220 278 239 260L234 277L258 244Z" fill="#101F27"/><path d="M191 280Q235 282 254 251" fill="none" stroke="#537080" stroke-width="3"/><circle cx="254" cy="226" r="21" fill="#f45f26" stroke="#101F27" stroke-width="3"/><circle cx="257" cy="225" r="15" fill="#101F27"/><circle cx="262" cy="221" r="4.4" fill="#fff9e8"/><circle cx="251" cy="232" r="1.9" fill="#fff9e8"/>
+</g>
+<g id="beak">
+<path d="M330 195C397 209 462 268 466 356Q449 367 411 352C355 332 335 308 292 301Q292 240 330 195Z" fill="url(#bill)" stroke="#101F27" stroke-width="7"/><path d="M331 195Q381 246 352 324L289 302Q292 243 331 195Z" fill="#E8B65D" stroke="#101F27" stroke-width="3"/><path d="M331 206Q361 244 342 311L300 293Q302 252 331 206Z" fill="#375566" stroke="#101F27" stroke-width="3"/><path d="M307 276L328 220Q344 237 343 266L331 246L326 253Q323 266 307 276Z" fill="#7d9ea7"/><path d="M316 253Q322 232 333 233Q334 239 325 246Z" fill="#101F27"/><path d="M362 223Q394 264 375 326M391 244Q419 289 404 340M418 270Q440 315 431 348" fill="none" stroke="#a03220" stroke-width="6"/><path d="M356 218Q391 265 369 327M386 238Q414 286 398 340M412 264Q435 307 426 350" fill="none" stroke="#ffcd5d" stroke-width="4"/><path d="M295 286Q349 285 461 349Q449 350 434 343Q358 300 295 299Z" fill="#101F27"/><path d="M294 279C272 260 251 283 268 300Q276 308 295 299Z" fill="#f49c2e" stroke="#101F27" stroke-width="4"/><path d="M269 290Q270 276 283 281L289 285Z" fill="#ffe69b"/><path d="M357 310Q361 314 363 315M388 323L392 326" fill="none" stroke="#fb9740" stroke-width="3"/>
+</g>
+<g id="cap" transform="rotate(-8 221 122)">
+<path d="M109 148C87 126 49 116 53 83C57 35 159 34 226 21C288 10 375 22 376 68Q380 95 339 121L326 158Z" fill="url(#navy)" stroke="#101F27" stroke-width="7"/><path d="M63 93Q61 59 109 54Q205 40 259 29Q184 60 120 67L106 75L160 61Q127 72 113 89Q99 82 63 93Z" fill="#365465"/><path d="M127 146Q232 77 356 90" fill="none" stroke="#E8B65D" stroke-width="4"/><path d="M108 132Q197 98 343 106L340 148Q220 155 117 183Z" fill="#101F27" stroke="#101F27" stroke-width="4"/><path d="M158 156Q290 119 350 143Q387 150 391 164Q347 184 301 167Q262 156 158 169Z" fill="#071822" stroke="#101F27" stroke-width="4"/><path d="M298 159Q362 173 381 160" fill="none" stroke="#E8B65D" stroke-width="3"/><path d="M143 135Q208 146 333 113L333 128Q208 164 143 146Z" fill="url(#brass)" stroke="#101F27" stroke-width="2"/><path d="M150 147Q238 154 329 126" fill="none" stroke="#E8B65D" stroke-width="3"/><circle cx="140" cy="142" r="12" fill="url(#brass)" stroke="#101F27" stroke-width="4"/><circle cx="335" cy="119" r="10" fill="url(#brass)" stroke="#101F27" stroke-width="4"/><circle cx="258" cy="91" r="36" fill="#113739" stroke="#E8B65D" stroke-width="4"/><circle cx="258" cy="91" r="30" fill="none" stroke="#E8B65D" stroke-width="1"/><circle cx="258" cy="76" r="5" fill="none" stroke="#FFF1CE" stroke-width="4"/><path d="M258 81V111M246 87H270M239 96Q256 126 277 96" fill="none" stroke="#FFF1CE" stroke-width="4"/><path d="M236 90L248 96L235 103M280 90L269 96L280 103" fill="#FFF1CE"/>
+</g>
+
+</g>
+
+</svg>
+</header>
+<section class="install">
+<p><strong>Before sailing</strong> &nbsp; Quit Sailwind and back up every save and the matching profile. On Sailwind 1.0.7 with BepInEx 5.4.23.5, merge the bundle’s BepInEx folder or both standalone BepInEx folders beside Sailwind.exe. Start a fresh career in an unused slot. Keep both plugins installed until you withdraw the launch.</p>
+</section>
+<div class="columns">
+<div>
+<section>
+<h2><span class="num">01</span>Buy and provision</h2>
+<p>Find the launch at Siren Song. Press <kbd>F</kbd> on her board to pay <b>90 gold</b>. Bring Crowns for coal sacks and boiler water. Stow freight low and centred. Keep the working deck clear.</p>
+<p>She comes with 25 kg of coal and 120 L in reserve. Press <kbd>R</kbd> to buy supplies at the shop. Pour water into the green inlet. Use coal sacks on the bunker beside the boiler.</p>
+</section>
+<section>
+<h2><span class="num">02</span>Check both glasses</h2>
+<p>Stay tied up. Leave the red stop shut and the reverser in neutral. Step down to starboard. Press <kbd>F</kbd> on the boiler dial. Aim for <b>150–160 kg</b> in the boiler before lighting.</p>
+<p>Need water? With empty hands, hold <kbd>F</kbd> on the pump beside the glass for 1.1 seconds. Keep looking at it. Release between strokes. Each moves up to 9 L from reserve to boiler.</p>
+</section>
+<section>
+<h2><span class="num">03</span>Raise steam</h2>
+<p>Open the furnace fully. Take the shovel. Use <kbd>F</kbd> on the bunker, then on the firebox. From empty give it <b>six loads of 2 kg</b>. Rack the shovel.</p>
+<p>Tap <kbd>F</kbd> on the draught below the door until <b>100%</b>. Press the red striker, check the flame and shut the door. Allow several minutes to reach <b>5–6 bar</b>.</p>
+<p>Tap <kbd>R</kbd> twice on the draught for <b>65%</b>. Top the fire up to 10–12 kg. Check water, stow the shovel and close both door and engine grating.</p>
+</section>
+</div>
+<div>
+<section>
+<h2><span class="num">04</span>Slip the lines</h2>
+<p>Check traffic. Hold <kbd>F</kbd> briefly on the long starboard whistle cord. Release or look away. It uses live steam. With empty hands, free both lines at the small eyes above the fairleads. Check the anchor is stowed.</p>
+<p>Face the levers to port of the wheel. Use <kbd>F</kbd> to open the red stop on the right. From neutral, tap the middle lever with <kbd>F</kbd> for ahead or <kbd>R</kbd> for astern. Check your clearance.</p>
+<p>Tap <kbd>F</kbd> once on the left regulator for <b>25%</b>. Use <kbd>R</kbd> to ease it. Allow for the stern to swing.</p>
+</section>
+<section>
+<h2><span class="num">05</span>Keep the watch</h2>
+<p>In clear water try these starting orders.</p>
+<table>
+<thead><tr><th>Open exhaust</th><th>Regulator</th><th>Draught</th></tr></thead>
+<tbody><tr><td>Cruise</td><td>45%</td><td>65%</td></tr>
+<tr><td>Economy</td><td>32%</td><td>46%</td></tr></tbody>
+</table>
+<p>Check the fire, boiler and reserve every <b>four real minutes</b>, sooner under load. Leave sea room before going forward. The starting water reserve lasts under an hour at cruise.</p>
+<p>If shaft speed rises in a swell, ease the regulator. Shorten sail early and seek shelter.</p>
+</section>
+<section>
+<h2><span class="num">06</span>Stop and make fast</h2>
+<p>Select neutral. Let the shaft fall to <b>zero RPM</b> before reversing. Use gentle power. Once secure, return to neutral, close the red stop and shut draught to 0%. Check water, pressure and bilge.</p>
+</section>
+</div>
+</div>
+<aside>
+<div><h3>Emergency stop</h3>
+<p>Press <kbd>Backspace</kbd> aboard to isolate the engine. The launch coasts. Close the draught separately. The boiler stays hot and may still gain pressure.</p></div>
+<div><h3>Low boiler water</h3>
+<p>Below <b>64 kg</b>, pump immediately. At <b>32 kg</b> the fire and steam cut out. Refill the reserve, pump above 64 kg and relight before restarting.</p></div>
+</aside>
+<footer><span>Sopwall &nbsp; · &nbsp; Sailwind &nbsp; · &nbsp; 0.6.0</span><a href="Diagram.html">Engineering plates</a><a href="Manual.html">Owner’s handbook</a></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Puffin questions"
+    url: "https://github.com/Sopwall/Puffin/discussions"
+    about: "Ask a question or talk through an early idea."

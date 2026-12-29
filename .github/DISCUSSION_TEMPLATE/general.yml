@@ -1,0 +1,17 @@
+title: "[Puffin] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use Issues for bugs or a specific feature request. Keep personal details out of public posts."
+  - type: textarea
+    id: question
+    attributes:
+      label: "What would you like to know about the launch?"
+      description: "Describe your question and anything you have already tried."
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: "Details that might help"
+      description: "Mention your ship fittings and game and plugin versions."
