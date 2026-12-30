@@ -2,6 +2,8 @@
 
 **Pay 15 Crowns at Siren Song, carry home 60 L, return the empty for 12 Crowns.** A full cask weighs 68 kg, including 8 kg of cooperage. The green band, painted caution and red stripe distinguish the small cask from ordinary drinking water.
 
+**Using Economy Overhaul?** Check the actual offer at the shop. The prices and returns in this guide assume the standard economy. See [compatibility](Compatibility.md#playing-with-other-mods).
+
 ## At the quay
 
 Use **Buy** on the marked cask beside the coal. Carry it to the same inlet you use for fresh water. Tap **Use** for up to 9 L. Hold steady to continue. Let go or look away to stop. A full reservoir stops the transfer. Keep the partly filled cask for later. Six taps take 54 L and the seventh takes the last 6 L.

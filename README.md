@@ -6,13 +6,13 @@
 
 I wanted to get the morning freight out of Siren Song even on days when the flags hang limp. Puffin is a 13.8 m coastal launch for Sailwind with a coal-fired boiler, a screw engine and two sails. When the breeze picks up, you can sail her home or keep the engine turning under canvas.
 
-**[Download Puffin with Steamwind · Free public beta 0.6.1](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.1/Puffin-Bundle-0.6.1.zip)**
+**[Download Puffin with Steamwind · Free public beta 0.6.1.1](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.1.1/Puffin-Bundle-0.6.1.1.zip)**
 
-For your first voyage, take the bundle above. It includes both mods. Already have Steamwind 0.6.0? [Download Puffin alone](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.1/Puffin-0.6.1.zip) instead. GitHub’s source archives don’t include the plugins.
+For your first voyage, take the bundle above. It includes both mods. Already have Steamwind 0.6.0? [Download Puffin alone](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.1.1/Puffin-0.6.1.1.zip) instead. GitHub’s source archives don’t include the plugins.
 
-**Updating from 0.6.0?** Back up first, then [replace Puffin.dll](Documentation/Compatibility.md#updating-an-existing-pair). Keep Steamwind 0.6.0 and your current career.
+**Updating from 0.6.0 or 0.6.1?** Back up first, then [replace Puffin.dll](Documentation/Compatibility.md#updating-an-existing-pair). Keep Steamwind 0.6.0 and your current career.
 
-[Release notes](https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.1) · [Checksums](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.1/SHA256SUMS.txt) · [Installation](Documentation/Installation.md) · [Updating](Documentation/Compatibility.md)
+[Release notes](https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.1.1) · [Checksums](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.1.1/SHA256SUMS.txt) · [Installation](Documentation/Installation.md) · [Updating](Documentation/Compatibility.md)
 
 > **Before uninstalling either mod**, unload all possessions and cargo. [Withdraw Puffin](Documentation/Withdrawal.md) in every affected career with both mods installed. There’s no refund. Removing files first can prevent the career from loading.
 
