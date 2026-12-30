@@ -1,5 +1,13 @@
 # Puffin · Changes
 
+## 0.6.1.2 · Hull collision, pushing and seating
+
+- **Hull collision** · Swimmers now meet the sides and bottom of the hull. The starboard ladder still works.
+- **Pushing off** · You can now push Puffin from the quay. Stand on solid ground for a moment, aim at the outside rail and hold Use when you see **Push**.
+- **Wheelhouse seat** · The bench beside the wheel is 11 cm deeper. With Sailwind Player Model installed, look down at the cushion in first person and press your sit key (default **X**).
+
+**Updating from an earlier public beta?** Quit Sailwind and back up your saves, plugins and settings. Extract the ZIP outside the game and replace only `BepInEx/plugins/Puffin/Puffin.dll` in your active profile. Keep Steamwind 0.6.0 and your current career. The old `Puffin.bin` can stay where it is. Puffin now ignores it.
+
 ## 0.6.1.1 · Supply and installation fixes
 
 - **Economy Overhaul** · Puffin now recognises boiler water casks you’ve paid for. If an older cask still says “Buy the cask first”, try saving and reloading. Recovery depends on the save recording your purchase.
