@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Puffin · Owner’s handbook · The Maiden Voyage</title>
+<title>Puffin · Owner’s handbook · Owner’s handbook</title>
 <style>
 *{box-sizing:border-box}
 :root{--paper:#f7f3e9;--ink:#183738;--green:#123937;--bronze:#913d20;--line:#c5bca3;--hint:#495952}
@@ -82,7 +82,7 @@ h2,h3{break-after:avoid}article{margin:10pt 0}
 <h1>Puffin</h1>
 <p><b>Siren Song &nbsp; · &nbsp; 90 gold</b></p>
 <p>Your first watch aboard a single-handed coastal steamer, from buying coal to bringing her alongside again.</p>
-<small>SP-01 &nbsp; / &nbsp; The Maiden Voyage &nbsp; / &nbsp; Public beta 0.6.1.2</small>
+<small>SP-01 &nbsp; / &nbsp; Owner’s handbook &nbsp; / &nbsp; Public beta 0.6.2</small>
 </div>
 <img src="Passage.png" alt="Illustration of Puffin under steam">
 </div>
@@ -101,7 +101,7 @@ h2,h3{break-after:avoid}article{margin:10pt 0}
 <ol>
 <li>Quit Sailwind. Copy the entire save folder, including numbered backups, somewhere safe outside the game. Back up your profile separately. Profiles usually share <code>%USERPROFILE%\AppData\LocalLow\Raw Lion Workshop\Sailwind</code>.</li>
 <li>Fit the Windows x64 BepInEx 5 loader once. Tests used Windows Sailwind 1.0.7, Steam build 27660374, with BepInEx 5.4.23.5. Other builds are unverified. If the log reports a missing game API, quit without saving.</li>
-<li>Extract Puffin-Bundle-0.6.1.2.zip outside the game. Copy BepInEx into the folder with Sailwind.exe. Or install the two separate ZIPs as described in the <a href="Install.html">one-page guide</a>. Use one method only. Check the log for both plugins. Keep them installed until <a href="Withdrawal.md">withdrawal</a>.</li>
+<li>Extract Puffin-Bundle-0.6.2.zip outside the game. Copy BepInEx into the folder with Sailwind.exe. Or install the two separate ZIPs as described in the <a href="Install.html">one-page guide</a>. Use one method only. Check the log for both plugins. Keep them installed until <a href="Withdrawal.md">withdrawal</a>.</li>
 <li>Start a new Aestrin career and sail to Siren Song. With the optional New Beginnings mod, choose Siren Song as a starting port. Choose the cog to buy Puffin or Puffin to begin as her owner. Avoid the dhow at Siren Song because the berths can overlap.</li>
 </ol>
 <article>
@@ -183,6 +183,7 @@ h2,h3{break-after:avoid}article{margin:10pt 0}
 
 <section id="watch">
 <a class="back" href="#top">Top ↑</a><small>04 / A cold start</small>
+<aside><strong>Using Virtual Fireman?</strong> Stay moored, fill the bunker and feed tank, rack the empty shovel and close the door. With propulsion isolated choose <kbd>F9</kbd> → Prepare for Departure. Check the dials before casting off. See the <a href="Assistance.md">watch guide</a> or continue below to fire by hand.</aside>
 <h2>Raise steam at the quay</h2>
 <p>Print the <a href="QuickStart.html">one-page watch card</a> for your first departure. Follow the direction of steam and water on the <a href="Diagram.html">engineering plates</a> before opening the stop.</p>
 <p>Coal burns on the grate. Draught lets air through the fire. Heat turns boiler water into steam. The regulator admits that steam to the engine. With the factory exhaust, steam leaves the boat, so the boiler needs both fuel and replacement water.</p>
@@ -352,12 +353,13 @@ h2,h3{break-after:avoid}article{margin:10pt 0}
 <details open><summary>The range does not respond</summary>
 <p>Hold a single piece of purchased firewood or cookable food. Fold the chart leaf and aim at the black plate. Take an existing dish off before adding another. A stick already burning must finish before you add the next. Boiler coal and sealed freight cannot fuel the range.</p></details>
 <details open><summary>The sale board is missing</summary>
-<p>Check Siren Song first. An owned Puffin remains where she was saved. If registration fails, exit without saving and look in BepInEx/LogOutput.log for “Steamwind API 1 ready” and “Loading [Puffin 0.6.1.2]”. Check for errors after those lines. They confirm loader activity only. Verify the game build, both plugin files and possible conflicts in slots 243–247.</p></details>
+<p>Check Siren Song first. An owned Puffin remains where she was saved. If registration fails, exit without saving and look in BepInEx/LogOutput.log for “Steamwind API 1 ready” and “Loading [Puffin 0.6.2]”. Check for errors after those lines. They confirm loader activity only. Verify the game build, both plugin files and possible conflicts in slots 243–247.</p></details>
 </section>
 
 <section id="remove">
 <a class="back" href="#top">Top ↑</a><small>10 / Recovery</small>
-<h2>Withdraw before uninstalling</h2>
+<h2>Withdraw before removing Puffin</h2>
+<p>If you only want to remove Virtual Fireman, leave Puffin and Steamwind installed. Quit the game, back up and move the VirtualFireman plugin folder outside the active installation. Skip withdrawal.</p>
 <aside><strong>Withdrawal gives up the vessel, installed equipment and machinery stores without refund.</strong> For a normal break, save the game and keep the plugin installed.</aside>
 <ol>
 <li>Keep both matching plugins installed. Restore them first if you removed them prematurely. With the game closed, back up every current slot and its numbered backups.</li>

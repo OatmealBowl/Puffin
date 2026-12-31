@@ -6,25 +6,35 @@
 
 I wanted to get the morning freight out of Siren Song even on days when the flags hang limp. Puffin is a 13.8 m coastal launch for Sailwind with a coal-fired boiler, a screw engine and two sails. When the breeze picks up, you can sail her home or keep the engine turning under canvas.
 
-**[Download Puffin with Steamwind · Free public beta 0.6.1.2](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.1.2/Puffin-Bundle-0.6.1.2.zip)**
+## Choose one download
 
-For your first voyage, take the bundle above. It includes both mods. Already have Steamwind 0.6.0? [Download Puffin alone](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.1.2/Puffin-0.6.1.2.zip) instead. GitHub’s source archives don’t include the plugins.
+Open [Puffin releases](https://github.com/OatmealBowl/Puffin/releases) and expand **Assets** under **0.6.2**. GitHub’s source archives omit the plugins.
 
-**Updating from an earlier public beta?** Back up first, then [replace Puffin.dll](Documentation/Compatibility.md#updating-an-existing-pair). Keep Steamwind 0.6.0 and your current career.
+| File | Choose this if… |
+| --- | --- |
+| **Puffin-Bundle-0.6.2.zip** | You’re new to Puffin. This recommended bundle includes the launch and Steamwind 0.6.1. |
+| **Puffin-Complete-Bundle-0.6.2.zip** | You want [Virtual Fireman](https://github.com/OatmealBowl/Virtual-Fireman) too. All three plugins are included. Automation starts in Manual. |
+| **Puffin-0.6.2.zip** | You already have [Steamwind 0.6.1](https://github.com/OatmealBowl/Steamwind/releases). |
 
-[Release notes](https://github.com/OatmealBowl/Puffin/releases/tag/v0.6.1.2) · [Checksums](https://github.com/OatmealBowl/Puffin/releases/download/v0.6.1.2/SHA256SUMS.txt) · [Installation](Documentation/Installation.md) · [Updating](Documentation/Compatibility.md)
+**Updating?** Back up first and [update both Steamwind and Puffin](Documentation/Compatibility.md#updating-an-existing-pair). Keep your current career. No withdrawal is needed to update or to remove Virtual Fireman alone.
 
-> **Before uninstalling either mod**, unload all possessions and cargo. [Withdraw Puffin](Documentation/Withdrawal.md) in every affected career with both mods installed. There’s no refund. Removing files first can prevent the career from loading.
+[Release notes](RELEASE.md) · [Installation](Documentation/Installation.md) · [Compatibility](Documentation/Compatibility.md)
+
+> **Before removing Puffin or its framework**, unload all possessions and cargo. [Withdraw Puffin](Documentation/Withdrawal.md) in every affected career with both mods installed. There’s no refund. Removing files first can prevent the career from loading.
 
 ## Getting aboard
 
 1. I tested **Sailwind 1.0.7 on Windows x64** with BepInEx 5.4.23.5. Quit the game, back up your saves, plugins and settings, then [install the loader](Documentation/Installation.md) if needed.
-2. Extract your ZIP outside the game. Merge its `BepInEx` folder into the folder containing `Sailwind.exe`. Keep one copy of each plugin. At the menu, check `BepInEx/LogOutput.log` for both mods and any errors.
-3. Start a **fresh Aestrin career**. At Siren Song, check both quays for the dark funnel. Press **F** on the green board to buy Puffin for **90 gold**. Keep some crowns for coal, boiler water and provisions.
+2. Extract your ZIP outside the game. Merge its `BepInEx` folder into the folder containing `Sailwind.exe`. Keep one copy of each plugin. At the menu, check `BepInEx/LogOutput.log` for all installed plugins and any errors.
+3. For a first voyage, start a **fresh Aestrin career**. At Siren Song, check both quays for the dark funnel. Press **F** on the green board to buy Puffin for **90 gold**. Keep some crowns for coal, boiler water and provisions.
 
 Using **New Beginnings 1.11.3** at Siren Song? Choose the **cog**. The starter dhow can overlap Puffin at the quay and leave her adrift. See [starting a career](Documentation/Compatibility.md#starting-a-career).
 
-## Your first watch
+## Optional help at the boiler
+
+With [Virtual Fireman 0.1.0](https://github.com/OatmealBowl/Virtual-Fireman) installed, you can leave selected machinery jobs running while you stow cargo. Load coal and feedwater, rack the empty shovel, close the fire door and keep the red stop shut. Open F9, select Prepare for Departure, and let Virtual Fireman raise steam while you prepare for your voyage. You still control the helm, gear, regulator and lines. See the [quick guide](Documentation/Assistance.md).
+
+## Your first watch by hand
 
 <img align="right" src="Media/Passage.png" width="180" alt="Illustration of Puffin under steam with sails furled">
 
@@ -50,4 +60,4 @@ I’d love to see your liveries, drawings and voyage stories. Please credit Puff
 
 [Changes](CHANGELOG.md) · [Ideas for later](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Discussions](https://github.com/OatmealBowl/Puffin/discussions)
 
-*An unofficial Sailwind mod by OatmealBowl, powered by [Steamwind](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.0). No endorsement by Raw Lion Workshop. Siren Song Shipbuilding Company is fictional.*
+*An unofficial Sailwind mod by OatmealBowl, powered by [Steamwind](https://github.com/OatmealBowl/Steamwind/releases). No endorsement by Raw Lion Workshop. Siren Song Shipbuilding Company is fictional.*

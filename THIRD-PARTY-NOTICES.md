@@ -1,6 +1,6 @@
 # Credits and independent software
 
-OatmealBowl · 0.6.1.2
+OatmealBowl · 0.6.2
 
 This is an unofficial [Sailwind](https://store.steampowered.com/app/1764530/Sailwind/) mod. No endorsement by Raw Lion Workshop, the tool authors or the recordists is implied.
 
@@ -18,6 +18,6 @@ These downloads contain no copy of the game, loader or their libraries. Third-pa
 
 Siren Song Shipbuilding Company is the launch’s fictional builder. OatmealBowl publishes the mod. The vessel, drawings and captain mascot are project designs. Historical machinery and ordinary shipbuilding conventions remain available for independent interpretation.
 
-Puffin needs Steamwind. The official bundle includes both products with their separate terms. The standalone launch uses your separately installed framework.
+Puffin needs Steamwind. Both official Puffin bundles include Steamwind. The Complete Bundle also includes Virtual Fireman. Each product keeps its own terms. The standalone launch uses your separately installed framework.
 
 The engine, whistle, bells, coal fire, pumps, rain and water effects draw on **eleven field recordings**. Read **SoundCredits.md** for the titles, recordists, source links, licences and edits. Keep that sheet with Puffin. The original recordings retain their own terms, including Creative Commons Attribution 4.0 and 3.0. The game provides native sounds such as the galley stove during play.
