@@ -1,5 +1,11 @@
 # Puffin · Changes
 
+## 0.6.2.1 · Mod compatibility hotfix
+
+- Fixed a conflict with **HMS Leopard** that could leave Puffin unavailable, with the cargo hatch and most controls unresponsive. This could also interrupt loading an owned launch.
+- Fixed repeated `Puffin / Deck` collision errors when **Dangerous Waters** built its collision surfaces.
+- Fixed an error that could interrupt **NANDTweaks** while restoring ship state after loading a save.
+
 ## 0.6.2 · Machinery and lamp maintenance
 
 - Added support for the optional Virtual Fireman 0.1.0 add-on. Hand controls and the F8 panel remain available.

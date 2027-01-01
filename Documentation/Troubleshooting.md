@@ -6,11 +6,13 @@
 
 | Symptom | What to check |
 | --- | --- |
+| Puffin unavailable, or the cargo hatch and other controls stop responding | Quit without saving. Keep the log and check for the first Puffin error. If the stack mentions Leopard and AttachToController, update to 0.6.2.1 and check for duplicate copies. |
+| Repeated collision errors mentioning `Puffin / Deck` | Update Puffin to 0.6.2.1. This fixes deck collision for Dangerous Waters. If problems continue, include the full log in your report. |
 | No fresh log | Check the Windows x64 BepInEx 5 package, `winhttp.dll` and `doorstop_config.ini` beside `Sailwind.exe`. Use the [loader guide](https://docs.bepinex.dev/articles/user_guide/installation/index.html). |
 | No plugin messages | Look for an extra folder such as `BepInEx/BepInEx` or `BepInEx/plugins/BepInEx`. Extract the archives outside the game and copy just the provided top-level BepInEx folder to the game root. |
-| Missing Steamwind dependency | Check for `Loading [Steamwind: Steam Engine Framework 0.6.1]` and `Steamwind API 1 ready` before `Loading [Puffin 0.6.2]`. A loading line alone does not prove successful initialization. |
+| Missing Steamwind dependency | Check for `Loading [Steamwind: Steam Engine Framework 0.6.1]` and `Steamwind API 1 ready` before `Loading [Puffin 0.6.2.1]`. A loading line alone does not prove successful initialization. |
 | Duplicate versions or legacy conflict | Close the game. Search all plugin subfolders for `Steamwind.dll`, `Puffin.dll` and `FirstLight.dll`. Keep one matched pair. Move older product folders and the legacy plugin outside the loader. |
-| Missing Puffin.bin | Confirm the log says `Loading [Puffin 0.6.2]`. The hull is embedded. Update the active copy of Puffin.dll and check for duplicates. |
+| Missing Puffin.bin | Confirm the log says `Loading [Puffin 0.6.2.1]`. The hull is embedded. Update the active copy of Puffin.dll and check for duplicates. |
 | A paid cask asks you to buy it again | Update Puffin and reload the career. An older purchase can be recovered only if the save recorded ownership. See [other mods](Compatibility.md#playing-with-other-mods). |
 | Slot conflict or interface failure | Quit without saving. Verify the ZIP checksums, full product folders, game build and required versions. Test the matched pair in a fresh disposable slot. |
 | Good log but no ship | Steamwind alone provides machinery. Puffin is a separate plugin. Check both quays at **Siren Song** in Aestrin, especially if a starter occupies the usual berth. Visit **Fort Aestrin** for refits. |

@@ -1,18 +1,20 @@
-# Puffin 0.6.2 · Machinery and lamp maintenance
+# Puffin 0.6.2.1 · Mod compatibility hotfix
 
-Puffin can now work with [Virtual Fireman 0.1.0](https://github.com/OatmealBowl/Virtual-Fireman). The add-on can light the fire, bring the boiler up to pressure and tend the machinery under way. You still buy and load supplies, handle the lines and work the helm. Puffin’s night lamps also cast light on nearby surfaces.
+This update fixes three conflicts reported or reproduced with other Sailwind mods.
 
-The roof and mast lamps stay lit from every viewing angle at night. Automatic draught adjustments are quiet. Moving the control by hand still clicks, and you can still hear coal hit the grate.
+- Fixed a conflict with **HMS Leopard** that could leave Puffin unavailable, with the cargo hatch and most controls unresponsive. This could also interrupt loading an owned launch.
+- Fixed repeated `Puffin / Deck` collision errors when **Dangerous Waters** built its collision surfaces.
+- Fixed an error that could interrupt **NANDTweaks** while restoring ship state after loading a save.
 
-**F9 → Settings → Continue orders ashore** is off by default. Tie up, close the steam stop and put the reverser in neutral. Give the order aboard before stepping onto the quay. The watch uses your coal and water. Board again to issue a new order or resume interrupted work.
+**Already on Puffin 0.6.2?** Quit Sailwind and back up your saves, plugins and settings. Download **Puffin-0.6.2.1.zip** and replace the old Puffin plugin in your active installation. Keep just one copy of Puffin.dll. Keep Steamwind 0.6.1 and any installed Virtual Fireman 0.1.0. You can continue your career without withdrawing the launch.
 
-Choose one ZIP from the release assets.
+## Choose one download
 
-- **Puffin-Bundle-0.6.2.zip** is the recommended download for new players. It contains Puffin and Steamwind 0.6.1.
-- **Puffin-Complete-Bundle-0.6.2.zip** also includes Virtual Fireman. Automation starts in **Manual**.
-- **Puffin-0.6.2.zip** contains the launch only. Install [Steamwind 0.6.1](https://github.com/OatmealBowl/Steamwind/releases) first.
+- **Puffin-Bundle-0.6.2.1.zip** includes Puffin and Steamwind 0.6.1. Recommended for new players.
+- **Puffin-Complete-Bundle-0.6.2.1.zip** adds [Virtual Fireman 0.1.0](https://github.com/OatmealBowl/Virtual-Fireman). New installations start in Manual.
+- **Puffin-0.6.2.1.zip** contains the launch alone. Requires [Steamwind 0.6.1](https://github.com/OatmealBowl/Steamwind/releases/tag/v0.6.1).
 
-**Updating an existing launch?** Keep your career and [update the framework and vessel together](https://github.com/OatmealBowl/Puffin/blob/main/Documentation/Compatibility.md). An update does not require withdrawal.
+[Installation and updates](https://github.com/OatmealBowl/Puffin/blob/main/Documentation/Installation.md) · [Compatibility and rollback](https://github.com/OatmealBowl/Puffin/blob/main/Documentation/Compatibility.md)
 
 Use Sailwind 1.0.7 on Windows x64. [Install BepInEx 5.4.23.5 separately](https://github.com/OatmealBowl/Puffin/blob/main/Documentation/Installation.md). Quit and back up saves, plugins and settings. Extract elsewhere, then merge the ZIP’s BepInEx folder beside Sailwind.exe. Keep one copy of each plugin. For your first voyage, bring 90 gold to Siren Song in Aestrin. Open `Documentation/QuickStart.html` for hand firing.
 
