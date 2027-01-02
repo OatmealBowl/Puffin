@@ -2,24 +2,24 @@
 
 **Refitting an existing boat?** [Read the owner instructions](Stores.html#owner) first. Back up the whole career before updating. After paying, leave the yard, save ashore, quit and reopen that slot to finish delivery. Resolve pending work before withdrawal. Downgrading requires restoring a matching pre-update save.
 
-**Recommended for Puffin 0.7.0 and Steamwind 0.6.1** · Windows x64, [Sailwind](https://store.steampowered.com/app/1764530/Sailwind/) 1.0.7 (Steam build 27660374, Unity 2019.1.10f1), [BepInEx 5.4.23.5](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5) with its included HarmonyX 2.9.0. Other game builds, systems and loader versions, including BepInEx 5.4.23.6, remain unverified. An interface check cannot establish full game compatibility.
+**Recommended for Puffin 0.7.0.1 and Steamwind 0.6.1** · Windows x64, [Sailwind](https://store.steampowered.com/app/1764530/Sailwind/) 1.0.7 (Steam build 27660374, Unity 2019.1.10f1), [BepInEx 5.4.23.5](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5) with its included HarmonyX 2.9.0. Other game builds, systems and loader versions, including BepInEx 5.4.23.6, remain unverified. An interface check cannot establish full game compatibility.
 
 | What you install | Expected behaviour |
 | --- | --- |
 | Steamwind 0.6.1 alone | API 1 loads. No player ship appears until a vessel plugin is installed. |
-| Puffin 0.7.0 with Steamwind 0.6.1 | Matched beta pair. Either the official bundle or the two individual packages will supply it. |
+| Puffin 0.7.0.1 with Steamwind 0.6.1 | Matched beta pair. Either the official bundle or the two individual packages will supply it. |
 | Puffin without Steamwind 0.6.1 | Unsatisfied dependency. Install Steamwind 0.6.1 before opening the career. |
 | Virtual Fireman 0.1.0 with Steamwind 0.6.1 | Optional. F9 opens the watch. Requires a compatible vessel to give orders. |
 | Puffin Complete Bundle | All three plugins. Manual is the initial preset on a clean installation. |
 | Multiple versions | Unsupported. Keep one copy of each plugin. Move legacy `FirstLight.dll` and its folder outside the game. |
 
-Steamwind and Puffin have independent versions. Puffin 0.7.0 requires `net.steampacket.steamwind` 0.6.1 or later. A later build satisfying this minimum still needs compatibility checks. The Puffin plugin ID is `net.steampacket.puffin`.
+Steamwind and Puffin have independent versions. Puffin 0.7.0.1 requires `net.steampacket.steamwind` 0.6.1 or later. A later build satisfying this minimum still needs compatibility checks. The Puffin plugin ID is `net.steampacket.puffin`.
 
 ## Playing with other mods
 
 These notes include observations from earlier public beta versions. They describe individual combinations, without guaranteeing your full mod list.
 
-**HMS Leopard 1.5.3, Dangerous Waters 0.1.6 and NANDTweaks 1.7.6** were tested together on Puffin 0.6.2.1. The launch could be purchased and reloaded with both sails fitted, and the cargo hatch opened and closed before and after saving. Update Puffin to 0.7.0 if you encounter a winch error during loading, repeated `Puffin / Deck` collision errors or a NANDTweaks ship-state error.
+**HMS Leopard 1.5.3, Dangerous Waters 0.1.6 and NANDTweaks 1.7.6** were tested together on Puffin 0.6.2.1. The launch could be purchased and reloaded with both sails fitted, and the cargo hatch opened and closed before and after saving. Update Puffin to 0.7.0.1 if you encounter a winch error during loading, repeated `Puffin / Deck` collision errors or a NANDTweaks ship-state error.
 
 **Economy Overhaul 1.3.5** sets its own prices and returns. Check the shop’s offer. In a Siren Song test, the 60 L cask cost 15 Crowns and the shop offered 8 back for the empty. If an older save records ownership without a price, Puffin can use the cask after reload but cannot reconstruct the original deposit.
 
@@ -35,16 +35,18 @@ These notes include observations from earlier public beta versions. They describ
 
 Start fresh in an unused Aestrin slot. Earn the 90 gold through trade and currency exchange. Keep crowns for provisions. Alternatively, **New Beginnings 1.11.3** can start a cog at Siren Song with custom funds. One tested start used 90 gold and 1,350 Aestrin crowns. With the game shut, that mod’s `[Starting Currency Overrides]` in `BepInEx/config/com.skeptic043.sailwind.newbeginnings.cfg` used `Aestrin = 1350` and `Gold = 90`. These optional settings affect new starts.
 
+In **New Beginnings 1.11.3**, turn off Random Boat and select Puffin to start as her owner. At Siren Song, a start with **Swan 1.3.2** can leave the western berth occupied by Swan and the eastern berth by the cog. Puffin checks the centre quay for a free pair of posts and room to berth. All three retained their own lines after saving and reloading in testing. Other mods may change or occupy the quays. The fix leaves owned and occupied boats in place.
+
 For a **New Beginnings 1.11.3** start at Siren Song, avoid the dhow. In one fresh career the two boats started in the same berth, Puffin drifted away and the game reported the dhow sinking. With the cog, Puffin was tied up at the other quay. If the boats overlap on a new start, quit without saving and try a cog in an unused slot.
 
 A test career from Puffin 0.5.2 continued on the beta. This is limited evidence. Earlier careers remain outside the support target. Even a different profile can still use the same save files. Never reopen a withdrawn slot’s old backups without the original dependencies.
 
 ## Updating an existing pair
 
-**Keep the current career.** If you have Steamwind 0.6.1, update Puffin only. Otherwise update Steamwind and Puffin together. The standard bundle contains Steamwind 0.6.1 and Puffin 0.7.0. The Complete Bundle adds Virtual Fireman 0.1.0. Puffin no longer reads a separate hull file.
+**Keep the current career.** If you have Steamwind 0.6.1, update Puffin only. Otherwise update Steamwind and Puffin together. The standard bundle contains Steamwind 0.6.1 and Puffin 0.7.0.1. The Complete Bundle adds Virtual Fireman 0.1.0. Puffin no longer reads a separate hull file.
 
 1. Quit fully. Follow the [backup instructions](Installation.md). Verify the backup is readable and includes every slot and its companion mod data. Keep the current game version, product versions, archives and complete loader profile recorded together.
-2. Read both sets of release notes. Verify each ZIP against the SHA-256 for its exact filename. In PowerShell, `Get-FileHash -Algorithm SHA256 -LiteralPath .\Puffin-Bundle-0.7.0.zip` checks the bundle in the current folder. Stop on any mismatch.
+2. Read both sets of release notes. Verify each ZIP against the SHA-256 for its exact filename. In PowerShell, `Get-FileHash -Algorithm SHA256 -LiteralPath .\Puffin-Bundle-0.7.0.1.zip` checks the bundle in the current folder. Stop on any mismatch.
 3. Move the old product folders outside the game. Preserve `BepInEx/config` and all unrelated mods. With the game still shut, [install](Installation.md) the refreshed product folders as units. If Steamwind 0.6.1 is already present, replace only Puffin. Otherwise use the bundle or install Steamwind first, then Puffin. Never mix manager and manual copies.
 4. Check the log for the correct versions and any errors before playing. Verify the selected settings. On a disposable career, check ownership, nameboards, cargo, possessions, machinery, lines and refit before saving and after a complete restart. Keep the backup.
 5. If a check fails, stop without saving again. Close Sailwind. Set aside the affected files. Restore the matched pre-update plugin set, settings, entire save folder and corresponding companion data together. Check the game version, then reopen a copy of the original slot. Never load a newly converted slot with older binaries.
@@ -57,6 +59,6 @@ New Beginnings is optional. Selected map, vessel, yard and gameplay combinations
 
 ## Optional engineering assistance
 
-If you already use Steamwind 0.6.1 and Puffin 0.7.0, you can add Virtual Fireman 0.1.0 on its own. With the game shut, merge its BepInEx folder into the same installation or active profile. Keep just one copy. Existing preferences can survive an update. Check the Automation tab aboard.
+If you already use Steamwind 0.6.1 and Puffin 0.7.0.1, you can add Virtual Fireman 0.1.0 on its own. With the game shut, merge its BepInEx folder into the same installation or active profile. Keep just one copy. Existing preferences can survive an update. Check the Automation tab aboard.
 
 To remove the add-on alone, cancel the order, secure the ship, save and quit. Back up, then move the VirtualFireman plugin folder outside the active installation. Keep Puffin and Steamwind installed. No surrender of your vessel is needed. Keep the configuration to restore your preferences when reinstalling.

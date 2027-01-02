@@ -6,19 +6,21 @@
 
 I wanted to get the morning freight out of Siren Song even on days when the flags hang limp. Puffin is a 13.8 m coastal launch for Sailwind with a coal-fired boiler, a screw engine and two sails. When the breeze picks up, you can sail her home or keep the engine turning under canvas.
 
+**New in 0.7.0.1** · [New Beginnings and Swan fixes](CHANGELOG.md) restore the starting boat choice and separate the boats at Siren Song.
+
 ## The Ship’s Stores
 
 Choose a 15.3 or 16.8 m hull, fit a different wheelhouse, or start small with a chart drawer. The standard launch is still 90 gold. Open **Documentation/Stores.html** from the extracted download for the illustrated catalogue and offline 3D configurator.
 
 ## Choose one download
 
-Open [Puffin releases](https://github.com/OatmealBowl/Puffin/releases) and expand **Assets** under **0.7.0**. GitHub’s source archives omit the plugins.
+Open [Puffin releases](https://github.com/OatmealBowl/Puffin/releases) and expand **Assets** under **0.7.0.1**. GitHub’s source archives omit the plugins.
 
 | File | Choose this if… |
 | --- | --- |
-| **Puffin-Bundle-0.7.0.zip** | You’re new to Puffin. This recommended bundle includes the launch and Steamwind 0.6.1. |
-| **Puffin-Complete-Bundle-0.7.0.zip** | You want the optional engineering watch too. All three plugins are included. Automation starts in Manual. |
-| **Puffin-0.7.0.zip** | You already have [Steamwind 0.6.1](https://github.com/OatmealBowl/Steamwind/releases). |
+| **Puffin-Bundle-0.7.0.1.zip** | You’re new to Puffin. This recommended bundle includes the launch and Steamwind 0.6.1. |
+| **Puffin-Complete-Bundle-0.7.0.1.zip** | You want the optional engineering watch too. All three plugins are included. Automation starts in Manual. |
+| **Puffin-0.7.0.1.zip** | You already have [Steamwind 0.6.1](https://github.com/OatmealBowl/Steamwind/releases). |
 
 **Updating?** Keep your career. Back up first and replace Puffin alone if Steamwind 0.6.1 is already installed. Read [safe updating and rollback](Documentation/Compatibility.md) before loading your slot.
 
@@ -32,7 +34,7 @@ Open [Puffin releases](https://github.com/OatmealBowl/Puffin/releases) and expan
 2. Extract your ZIP outside the game. Merge its `BepInEx` folder into the folder containing `Sailwind.exe`. Keep one copy of each plugin. At the menu, check `BepInEx/LogOutput.log` for all installed plugins and any errors.
 3. For a first voyage, start a **fresh Aestrin career**. At Siren Song, check both quays for the dark funnel. Press **F** on the green board to buy Puffin for **90 gold**. Keep some crowns for coal, boiler water and provisions.
 
-Using **New Beginnings 1.11.3** at Siren Song? Choose the **cog**. The starter dhow can overlap Puffin at the quay and leave her adrift. See [starting a career](Documentation/Compatibility.md#starting-a-career).
+Using **New Beginnings 1.11.3** at Siren Song? Select **Puffin** to start as her owner or the **cog** to buy her at the quay. The starter dhow can overlap Puffin at the quay and leave her adrift. See [starting a career](Documentation/Compatibility.md#starting-a-career).
 
 ## Optional help at the boiler
 

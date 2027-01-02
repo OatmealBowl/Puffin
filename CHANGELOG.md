@@ -1,5 +1,10 @@
 # Puffin · Changes
 
+## 0.7.0.1 · New Beginnings and Swan
+
+- Restored Puffin to the **New Beginnings** starting boat menu.
+- Fixed Puffin spawning in the same berth as the **Swan-class sloop** when starting at Siren Song. The unowned launch can now use the centre quay when the other berths are occupied and the centre is clear.
+
 ## 0.7.0 · The Ship’s Stores
 
 - Keep the 13.8 m original or extend Puffin to 15.3 or 16.8 m. Four wheelhouses fit each length.

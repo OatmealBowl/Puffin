@@ -6,10 +6,10 @@ Use **Sailwind 1.0.7 on Windows x64** and **BepInEx 5.4.23.5**. GitHub’s sourc
 
 | Choose one route | Contents |
 | --- | --- |
-| [Puffin-Bundle-0.7.0.zip](https://github.com/OatmealBowl/Puffin/releases) | Recommended for new players. Includes Puffin and Steamwind. |
-| [Puffin-Complete-Bundle-0.7.0.zip](https://github.com/OatmealBowl/Puffin/releases) | Adds Virtual Fireman. Starts in Manual on a clean install. |
+| [Puffin-Bundle-0.7.0.1.zip](https://github.com/OatmealBowl/Puffin/releases) | Recommended for new players. Includes Puffin and Steamwind. |
+| [Puffin-Complete-Bundle-0.7.0.1.zip](https://github.com/OatmealBowl/Puffin/releases) | Adds Virtual Fireman. Starts in Manual on a clean install. |
 | [Steamwind-0.6.1.zip](https://github.com/OatmealBowl/Steamwind/releases) | Framework alone. Install this first if adding individual plugins. |
-| [Puffin-0.7.0.zip](https://github.com/OatmealBowl/Puffin/releases) | Launch alone. Requires Steamwind 0.6.1. |
+| [Puffin-0.7.0.1.zip](https://github.com/OatmealBowl/Puffin/releases) | Launch alone. Requires Steamwind 0.6.1. |
 | VirtualFireman-0.1.0.zip | Engineering watch alone. Requires Steamwind 0.6.1. Puffin is optional. |
 
 ## 1 · Protect your saves
@@ -36,7 +36,7 @@ Use just one copy of each plugin. A bundle already supplies the framework. The S
 
 ## 4 · Check before sailing
 
-Start to the menu. Look for **Steamwind API 1 ready** and check for errors after the loading lines. For the launch, check **Puffin 0.7.0**. For engineering assistance, check **Virtual Fireman 0.1.0**. [Resolve problems](Troubleshooting.md) before opening a career.
+Start to the menu. Look for **Steamwind API 1 ready** and check for errors after the loading lines. For the launch, check **Puffin 0.7.0.1**. For engineering assistance, check **Virtual Fireman 0.1.0**. [Resolve problems](Troubleshooting.md) before opening a career.
 
 Steamwind alone adds no ship. For your first trip on Puffin, start in Aestrin in an unused slot. Check both quays at **Siren Song**. Press **F** on the green sign to buy the launch for **90 gold**. Save, exit and reopen to verify ownership.
 

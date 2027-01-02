@@ -1,4 +1,4 @@
-# Puffin permissions · 0.7.0
+# Puffin permissions · 0.7.0.1
 
 I’m OatmealBowl. I made Puffin for Sailwind and she’ll always be free. Take her out, change things for your own use and share your adventures. Fan art is always welcome!
 
