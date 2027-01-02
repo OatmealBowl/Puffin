@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Puffin | Shipyard drawing office</title>
+<link rel="stylesheet" href="Office.css">
+</head>
+<body>
+<header>
+ <div class="identity">
+  <svg viewBox="0 0 76 44" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M4 29h69l-11 8H11zM8 41q6-3 12 0t12 0t12 0t12 0t12 0M12 29V17h17v12m-20-12h23m-15 0v8m7-8v8M8 25h25m6 4V15h5v14m-7-14h9m-13 5h18M54 29V2m-2 0h5M54 6l15 22M54 8 37 12"/>
+    <path d="M55 2h12l-4 3 4 3H55z" fill="#dda855" stroke="none"/>
+  </g></svg>
+  <div><h1>Puffin</h1><div>Shipyard drawing office</div></div>
+ </div>
+ <span class="edition">SP–01 &nbsp; / &nbsp; 0.7.0 · The Ship’s Stores</span>
+ <button type="button" id="compare">Compare lengths</button>
+ <button type="button" id="reset" title="Return the study to Puffin 0.6.2.1">Reset to 0.6.2.1</button>
+</header>
+<main>
+ <section id="plate" aria-label="Interactive ship model">
+  <div id="stage" tabindex="0" aria-label="Drag to orbit, scroll to zoom, right drag to pan"></div>
+  <div id="caption"><span id="profile"></span><h2 id="captionName"></h2><span id="dimension"></span></div>
+  <div id="views" class="bar" role="group" aria-label="Camera"></div>
+  <div id="status">Assembling Puffin…</div>
+  <div id="quarters" hidden></div>
+  <div id="zoom" class="bar" aria-label="Zoom and centre">
+   <button id="near" aria-label="Zoom in">+</button>
+   <button id="far" aria-label="Zoom out">−</button>
+   <button id="fit" aria-label="Centre camera" title="Centre camera">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M4 15v5h5m6 0h5v-5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
+   </button>
+  </div>
+  <div id="display" class="bar" role="group" aria-label="Drawing layers"></div>
+  <div id="hints">Drag to orbit &nbsp; / &nbsp; Right drag to pan &nbsp; / &nbsp; Scroll to zoom</div>
+ </section>
+ <aside>
+  <nav id="tabs" aria-label="Refit categories"></nav>
+  <div id="tools"><button id="pin">Pin as A</button><button id="ab">A / B</button><button id="save">Export</button><button id="load">Import</button><input type="file" id="upload" hidden accept="application/json,.json"></div>
+  <div id="selection" role="region" aria-label="Drawing options"></div>
+  <div id="summary">
+    <button id="quote"><span>Refit estimate <small>common units</small></span><strong id="total"></strong><span aria-hidden="true">›</span></button>
+    <div id="notice" role="status"></div>
+  </div>
+ </aside>
+ <section id="readings" aria-label="Calculated measurements"></section>
+</main>
+<dialog id="receipt"><div class="dialogtop"><h2>Refit estimate</h2><button id="closeReceipt">Close</button></div><div id="breakdown"></div></dialog>
+<dialog id="comparison"><div class="dialogtop"><h2>Compare two refits</h2><button id="usePin">Use A</button><button id="closePair">Close</button></div><div id="pairSheet"></div></dialog>
+<noscript>JavaScript is required to view the local 3D models.</noscript>
+<script src="Data/three.min.js"></script><script src="Data/OrbitControls.js"></script>
+<script src="Data/DrawingOffice.js"></script><script src="Data/KitStreams.js"></script>
+<script src="Data/H0Stream.js"></script><script src="Data/H1Stream.js"></script>
+<script src="Data/H2Stream.js"></script>
+<script src="estimate.js"></script><script src="Scene.js"></script><script src="Fits.js"></script><script src="Office.js"></script><script src="Orders.js"></script>
+</body></html>

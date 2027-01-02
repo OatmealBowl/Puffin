@@ -1,5 +1,7 @@
 # Withdrawing Puffin and removing the plugins
 
+**Refitting an existing boat?** [Read the owner instructions](Stores.html#owner) first. Back up the whole career before updating. After paying, leave the yard, save ashore, quit and reopen that slot to finish delivery. Resolve pending work before withdrawal. Downgrading requires restoring a matching pre-update save.
+
 **Withdrawal permanently surrenders Puffin, fitted equipment and machinery stores without reimbursement.** Leave the plugins installed for a break. Direct removal while owning Puffin can stop the save loading.
 
 **Removing just Virtual Fireman?** Skip withdrawal. Quit and move only the VirtualFireman add-on folder out of the active installation. Leave Puffin and Steamwind in place.

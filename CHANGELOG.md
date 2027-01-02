@@ -1,5 +1,12 @@
 # Puffin · Changes
 
+## 0.7.0 · The Ship’s Stores
+
+- Keep the 13.8 m original or extend Puffin to 15.3 or 16.8 m. Four wheelhouses fit each length.
+- Choose individual fittings or sets, from a chart drawer to a weather chest. Full enclosed storage rises from 322.4 to 598.7 litres.
+- Fit a cruising or towing screw, boiler jacket, draught cap, twin whistle or a 240 L extra feed tank on the longest hull.
+- Compare designs in the offline drawing office. The shipyard checks your order and backs up the last save before a paid refit.
+
 ## 0.6.2.1 · Mod compatibility hotfix
 
 - Fixed a conflict with **HMS Leopard** that could leave Puffin unavailable, with the cargo hatch and most controls unresponsive. This could also interrupt loading an owned launch.

@@ -1,6 +1,6 @@
 # Credits and independent software
 
-OatmealBowl · 0.6.2.1
+OatmealBowl · 0.7.0
 
 This is an unofficial [Sailwind](https://store.steampowered.com/app/1764530/Sailwind/) mod. No endorsement by Raw Lion Workshop, the tool authors or the recordists is implied.
 
@@ -21,3 +21,5 @@ Siren Song Shipbuilding Company is the launch’s fictional builder. OatmealBowl
 Puffin needs Steamwind. Both official Puffin bundles include Steamwind. The Complete Bundle also includes Virtual Fireman. Each product keeps its own terms. The standalone launch uses your separately installed framework.
 
 The engine, whistle, bells, coal fire, pumps, rain and water effects draw on **eleven field recordings**. Read **SoundCredits.md** for the titles, recordists, source links, licences and edits. Keep that sheet with Puffin. The original recordings retain their own terms, including Creative Commons Attribution 4.0 and 3.0. The game provides native sounds such as the galley stove during play.
+
+The offline drawing office includes three.js and OrbitControls under MIT. See Documentation/DrawingOffice/Data/LICENSE. The two whistle previews use the recording and attribution in Documentation/SoundCredits.md with resampling, gain, mixing, overlap and fades.
