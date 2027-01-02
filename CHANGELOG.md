@@ -1,5 +1,10 @@
 # Puffin · Changes
 
+## 0.7.0.2 · Better Drag compatibility
+
+- Fixed a bug that could sink Puffin at the quay with **Better Drag** installed.
+- Puffin keeps her usual buoyancy and drag when Better Drag cannot handle all 24 of her buoyancy points. Better Drag stays active on other supported boats.
+
 ## 0.7.0.1 · New Beginnings and Swan
 
 - Restored Puffin to the **New Beginnings** starting boat menu.

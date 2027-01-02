@@ -6,7 +6,7 @@
 
 I wanted to get the morning freight out of Siren Song even on days when the flags hang limp. Puffin is a 13.8 m coastal launch for Sailwind with a coal-fired boiler, a screw engine and two sails. When the breeze picks up, you can sail her home or keep the engine turning under canvas.
 
-**New in 0.7.0.1** · [New Beginnings and Swan fixes](CHANGELOG.md) restore the starting boat choice and separate the boats at Siren Song.
+**New in 0.7.0.2** · [Fixed Puffin sinking at the quay with Better Drag](CHANGELOG.md). You can leave Better Drag enabled for your other boats.
 
 ## The Ship’s Stores
 
@@ -14,13 +14,13 @@ Choose a 15.3 or 16.8 m hull, fit a different wheelhouse, or start small with a 
 
 ## Choose one download
 
-Open [Puffin releases](https://github.com/OatmealBowl/Puffin/releases) and expand **Assets** under **0.7.0.1**. GitHub’s source archives omit the plugins.
+Open [Puffin releases](https://github.com/OatmealBowl/Puffin/releases) and expand **Assets** under **0.7.0.2**. GitHub’s source archives omit the plugins.
 
 | File | Choose this if… |
 | --- | --- |
-| **Puffin-Bundle-0.7.0.1.zip** | You’re new to Puffin. This recommended bundle includes the launch and Steamwind 0.6.1. |
-| **Puffin-Complete-Bundle-0.7.0.1.zip** | You want the optional engineering watch too. All three plugins are included. Automation starts in Manual. |
-| **Puffin-0.7.0.1.zip** | You already have [Steamwind 0.6.1](https://github.com/OatmealBowl/Steamwind/releases). |
+| **Puffin-Bundle-0.7.0.2.zip** | You’re new to Puffin. This recommended bundle includes the launch and Steamwind 0.6.1. |
+| **Puffin-Complete-Bundle-0.7.0.2.zip** | You want the optional engineering watch too. All three plugins are included. Automation starts in Manual. |
+| **Puffin-0.7.0.2.zip** | You already have [Steamwind 0.6.1](https://github.com/OatmealBowl/Steamwind/releases). |
 
 **Updating?** Keep your career. Back up first and replace Puffin alone if Steamwind 0.6.1 is already installed. Read [safe updating and rollback](Documentation/Compatibility.md) before loading your slot.
 

@@ -189,7 +189,7 @@ function numbers(message=''){
  if(!s.main||!s.stay||s.paint!=='original')warnings.push('Paint and sail prices excluded.')
  if(!warnings.length)warnings.push('Calculated estimates. Open the quote for supplies, capacity and assumptions.')
  status(warnings.join(' '))
- el('profile').textContent=s.hull+'  /  '+s.house+'   ·   0.7.0.1'
+ el('profile').textContent=s.hull+'  /  '+s.house+'   ·   0.7.0.2'
  el('captionName').textContent=names[s.hull]
  el('dimension').textContent=fmt(h.loa,2)+' × 3.70 m   /   '+names[s.house]+' cabin'
 }

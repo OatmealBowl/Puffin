@@ -1,13 +1,15 @@
-# Puffin 0.7.0.1 · New Beginnings and Swan
+# Puffin 0.7.0.2 · Better Drag compatibility
 
-- Restored Puffin to the **New Beginnings** starting boat menu.
-- Fixed Puffin spawning in the same berth as the **Swan-class sloop** when starting at Siren Song. The unowned launch can now use the centre quay when the other berths are occupied and the centre is clear.
+- Fixed a bug that could sink Puffin at the quay with **Better Drag** installed.
+- Puffin keeps her usual buoyancy and drag when Better Drag cannot handle all 24 of her buoyancy points. Better Drag stays active on other supported boats.
 
-**Updating from 0.7.0?** Quit Sailwind, back up your saves, plugins and settings, then replace only the Puffin folder using **Puffin-0.7.0.1.zip**. Keep one copy of each plugin. Steamwind 0.6.1 and optional Virtual Fireman 0.1.0 are unchanged. You can keep your career.
+**Updating from 0.7.0 or 0.7.0.1?** Quit Sailwind and back up your saves, plugins and settings. Extract **Puffin-0.7.0.2.zip** outside the game and replace only the Puffin plugin folder. Keep one copy of each plugin. Steamwind 0.6.1 and optional Virtual Fireman 0.1.0 are unchanged.
 
-Tested with New Beginnings 1.11.3 and Swan 1.3.2. The berth fix prevents the overlap on a fresh start. It does not move an owned or occupied Puffin. If two boats overlap on a new start, quit without saving.
+**Already saved after she sank?** Try the update on a copy of your save. An unowned Puffin floated again when we reloaded at Siren Song. Recovery of purchased or loaded boats is unverified. If she stays submerged, quit without saving and restore a known good backup.
 
-**New installation** · Download **Puffin-Bundle-0.7.0.1.zip** for Puffin and Steamwind 0.6.1. Choose **Puffin-Complete-Bundle-0.7.0.1.zip** to include optional Virtual Fireman 0.1.0. A fresh installation starts in Manual. Install BepInEx 5.4.23.5 separately on Sailwind 1.0.7 for Windows x64.
+Tested at the quay with Better Drag 1.4.0 and 1.4.1 beta 14, using New Beginnings 1.11.3. You can leave Better Drag installed.
+
+**New installation** · Download **Puffin-Bundle-0.7.0.2.zip** for Puffin and Steamwind 0.6.1. Choose **Puffin-Complete-Bundle-0.7.0.2.zip** to include optional Virtual Fireman 0.1.0. A fresh installation starts in Manual. Install BepInEx 5.4.23.5 separately on Sailwind 1.0.7 for Windows x64.
 
 Extract outside the game and merge the BepInEx folder beside Sailwind.exe. Open Documentation/QuickStart.html for first firing and Documentation/Stores.html for refits. For rollback restore a matching save and plugins together.
 
